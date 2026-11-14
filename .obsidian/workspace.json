@@ -14,10 +14,10 @@
               "type": "pdf",
               "state": {
                 "file": "docs/zju-courses/微机/ppt/N第一章 诸论.pdf",
-                "page": 9,
-                "left": -26,
-                "top": 328,
-                "zoom": 0.5875
+                "page": 11,
+                "left": -22,
+                "top": 2,
+                "zoom": 0.7010416666666667
               },
               "icon": "lucide-file-text",
               "title": "N第一章 诸论"
@@ -30,10 +30,10 @@
               "type": "pdf",
               "state": {
                 "file": "docs/zju-courses/微机/ppt/N第二章 单片机结构.pdf",
-                "page": 25,
-                "left": -26,
-                "top": 424,
-                "zoom": 0.5875
+                "page": 6,
+                "left": -22,
+                "top": 347,
+                "zoom": 0.7010416666666667
               },
               "icon": "lucide-file-text",
               "title": "N第二章 单片机结构"
@@ -46,9 +46,9 @@
               "type": "pdf",
               "state": {
                 "file": "docs/zju-courses/微机/ppt/N第三章 单片机指令系统.pdf",
-                "page": 33,
-                "left": 5,
-                "top": 194,
+                "page": 35,
+                "left": -40,
+                "top": 476,
                 "zoom": 0.67
               },
               "icon": "lucide-file-text",
@@ -62,10 +62,10 @@
               "type": "pdf",
               "state": {
                 "file": "docs/zju-courses/微机/ppt/N第四章  汇编语言程序设计.pdf",
-                "page": 5,
-                "left": -26,
-                "top": 71,
-                "zoom": 0.5875
+                "page": 1,
+                "left": -22,
+                "top": 544,
+                "zoom": 0.7010416666666667
               },
               "icon": "lucide-file-text",
               "title": "N第四章  汇编语言程序设计"
@@ -78,9 +78,9 @@
               "type": "pdf",
               "state": {
                 "file": "docs/zju-courses/微机/ppt/N第五章 单片机内部资源.pdf",
-                "page": 15,
-                "left": 41,
-                "top": 543,
+                "page": 46,
+                "left": -28,
+                "top": 215,
                 "zoom": 0.69
               },
               "icon": "lucide-file-text",
@@ -94,17 +94,27 @@
               "type": "pdf",
               "state": {
                 "file": "docs/zju-courses/微机/ppt/N第六章 单片机系统扩展.pdf",
-                "page": 68,
-                "left": -26,
-                "top": 5,
-                "zoom": 0.5875000000000001
+                "page": 88,
+                "left": -52,
+                "top": 141,
+                "zoom": 0.65
               },
               "icon": "lucide-file-text",
               "title": "N第六章 单片机系统扩展"
             }
+          },
+          {
+            "id": "529fe80eb0cba272",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "新标签页"
+            }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       },
       {
         "id": "e8fe96c9f441367d",
@@ -244,7 +254,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "docs/zju-courses/微机/微机复习.md",
+                "file": "docs/zju-courses/微机/ppt/N第六章 单片机系统扩展.pdf",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -328,7 +338,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 218.96484375
+    "width": 218.96484375,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -347,15 +358,15 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "f165152602090668",
+  "active": "ecd840e4181bde15",
   "lastOpenFiles": [
     "docs/zju-courses/微机/ppt/N第五章 单片机内部资源.pdf",
-    "docs/zju-courses/微机/ppt/N第一章 诸论.pdf",
-    "docs/zju-courses/微机/ppt/N第六章 单片机系统扩展.pdf",
-    "docs/zju-courses/微机/微机复习.md",
     "docs/zju-courses/微机/ppt/N第四章  汇编语言程序设计.pdf",
-    "docs/zju-courses/微机/ppt/N第三章 单片机指令系统.pdf",
+    "docs/zju-courses/微机/ppt/N第六章 单片机系统扩展.pdf",
     "docs/zju-courses/微机/ppt/N第二章 单片机结构.pdf",
+    "docs/zju-courses/微机/ppt/N第一章 诸论.pdf",
+    "docs/zju-courses/微机/微机复习.md",
+    "docs/zju-courses/微机/ppt/N第三章 单片机指令系统.pdf",
     "docs/zju-courses/微机/note.md",
     "docs/zju-courses/微机/作业题.md",
     "docs/zju-courses/微机/assets/微机复习-23.png",
