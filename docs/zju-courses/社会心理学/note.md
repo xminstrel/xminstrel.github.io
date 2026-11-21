@@ -82,3 +82,32 @@
 1. implicit measures
 
 
+## wu
+自恋：
+外显自尊高，內隐自尊低
+
+
+
+启发式加工：与人为善，反其道而行之
+
+![](assets/note-6.png)
+
+![](assets/note-7.png)
+还是挺有意思的
+
+
+![](assets/note-8.png)
+
+![](assets/note-9.png)
+
+
+![](assets/note-10.png)
+
+![](assets/note-11.png)
+
+![](assets/note-12.png)
+
+
+![](assets/note-13.png)
+
+![](assets/note-14.png)

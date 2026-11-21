@@ -589,7 +589,7 @@
     ]
   },
   "docs/robotic/机器人工程师学习计划.md": {
-    "scroll": 205.0146484375,
+    "scroll": 0,
     "cursor": {
       "from": {
         "line": 182,
@@ -687,14 +687,14 @@
     "expandedKeys": []
   },
   "docs/robotic/技术栈.md": {
-    "scroll": 183.86328125,
+    "scroll": 0,
     "cursor": {
       "from": {
-        "line": 190,
-        "ch": 6
+        "line": 4,
+        "ch": 0
       },
       "to": {
-        "line": 190,
+        "line": 4,
         "ch": 0
       }
     },
@@ -3303,15 +3303,15 @@
     ]
   },
   "docs/others/知识库/food/杭州美食.md": {
-    "scroll": 4.916666666666667,
+    "scroll": 19.970703125,
     "cursor": {
       "from": {
-        "line": 15,
-        "ch": 77
+        "line": 34,
+        "ch": 0
       },
       "to": {
-        "line": 15,
-        "ch": 77
+        "line": 34,
+        "ch": 0
       }
     },
     "expandedKeys": [
@@ -4626,15 +4626,15 @@
     "expandedKeys": []
   },
   "docs/zju-courses/机械制造基础/note.md": {
-    "scroll": 155.27213541666666,
+    "scroll": 458.1393229166667,
     "cursor": {
       "from": {
-        "line": 162,
-        "ch": 0
+        "line": 472,
+        "ch": 13
       },
       "to": {
-        "line": 162,
-        "ch": 0
+        "line": 472,
+        "ch": 13
       }
     },
     "expandedKeys": [
@@ -4687,7 +4687,7 @@
     "expandedKeys": []
   },
   "docs/robotic/具身智能与机器人学习长期学习路线图.md": {
-    "scroll": 257.9641927083333,
+    "scroll": 261.624736986552,
     "cursor": {
       "from": {
         "line": 74,
@@ -4754,15 +4754,15 @@
     "expandedKeys": []
   },
   "docs/zju-courses/社会心理学/note.md": {
-    "scroll": 31.235185185185184,
+    "scroll": 106.35416666666667,
     "cursor": {
       "from": {
-        "line": 5,
-        "ch": 1
+        "line": 112,
+        "ch": 23
       },
       "to": {
-        "line": 5,
-        "ch": 1
+        "line": 112,
+        "ch": 23
       }
     },
     "expandedKeys": [
@@ -4835,15 +4835,15 @@
     "expandedKeys": []
   },
   "docs/zju-courses/生物生产机器人/note.md": {
-    "scroll": 43.820070095866406,
+    "scroll": 0,
     "cursor": {
       "from": {
-        "line": 55,
-        "ch": 0
+        "line": 1,
+        "ch": 23
       },
       "to": {
-        "line": 55,
-        "ch": 0
+        "line": 1,
+        "ch": 23
       }
     },
     "expandedKeys": []
@@ -4972,15 +4972,15 @@
     "expandedKeys": []
   },
   "docs/scholar/idea.md": {
-    "scroll": 0,
+    "scroll": 101.53091032608695,
     "cursor": {
       "from": {
-        "line": 6,
-        "ch": 0
+        "line": 103,
+        "ch": 7
       },
       "to": {
-        "line": 6,
-        "ch": 0
+        "line": 103,
+        "ch": 7
       }
     },
     "expandedKeys": []
@@ -5031,11 +5031,11 @@
     "scroll": 0,
     "cursor": {
       "from": {
-        "line": 6,
+        "line": 9,
         "ch": 0
       },
       "to": {
-        "line": 6,
+        "line": 9,
         "ch": 0
       }
     },
@@ -5056,7 +5056,7 @@
     "expandedKeys": []
   },
   "docs/zju-courses/微机/微机复习.md": {
-    "scroll": 368.0787596899225,
+    "scroll": 302.90600203458797,
     "cursor": {
       "from": {
         "line": 385,
@@ -5145,15 +5145,15 @@
     "expandedKeys": []
   },
   "docs/zju-courses/具身智能导论/note.md": {
-    "scroll": 23.144239000171204,
+    "scroll": 23.667669753086418,
     "cursor": {
       "from": {
-        "line": 25,
-        "ch": 22
+        "line": 28,
+        "ch": 0
       },
       "to": {
-        "line": 25,
-        "ch": 22
+        "line": 28,
+        "ch": 0
       }
     },
     "expandedKeys": [
@@ -5169,6 +5169,48 @@
       },
       "to": {
         "line": 19,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/zju-courses/微机/2026-2027 微机原理及应用回忆卷.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 99,
+        "ch": 76
+      },
+      "to": {
+        "line": 99,
+        "ch": 76
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/zju-courses/生物传感器测试与技术/未命名.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/zju-courses/生物传感器测试与技术/note.md": {
+    "scroll": 5.465839120256526,
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 0
+      },
+      "to": {
+        "line": 7,
         "ch": 0
       }
     },
