@@ -134,3 +134,8 @@ flowchart TD
 
 
 
+
+--- 
+real to sim to real
+
+![](assets/idea.png)

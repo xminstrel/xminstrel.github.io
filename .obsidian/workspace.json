@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "ccb0ae1f34a63e64",
+        "id": "bad28f8d4264db0d",
         "type": "tabs",
         "children": [
           {
-            "id": "8e68938afcffa867",
+            "id": "859c596b729c92b5",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -22,21 +22,7 @@
             }
           },
           {
-            "id": "b0b186f5df989818",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "docs/zju-courses/社会心理学/note.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "note"
-            }
-          },
-          {
-            "id": "577282278cf1dc08",
+            "id": "113de64d1c5341fc",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -50,31 +36,21 @@
             }
           },
           {
-            "id": "356d62f39bbf45b9",
+            "id": "50865b00d8e2169b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/scholar/idea.md",
+                "file": "docs/others/知识库/food/杭州美食.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "idea"
-            }
-          },
-          {
-            "id": "0508b6b2584e227c",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "新标签页"
+              "title": "杭州美食"
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -296,54 +272,55 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "0508b6b2584e227c",
+  "active": "50865b00d8e2169b",
   "lastOpenFiles": [
-    "docs/scholar/idea.md",
-    "docs/robotic/机器人工程师学习计划.md",
-    "docs/robotic/具身智能与机器人学习长期学习路线图.md",
-    "docs/robotic/技术栈积累.md",
-    "docs/robotic/技术栈.md",
-    "docs/scholar/记录.md",
-    "docs/scholar/实行方案.canvas",
     "docs/zju-courses/具身智能导论/note.md",
+    "docs/scholar/idea.md",
+    "docs/scholar/assets/idea.png",
+    "docs/scholar/assets",
+    "docs/about_me.md",
+    "docs/index.md",
+    "docs/zju-courses/微机/2026-2027 微机原理及应用回忆卷.md",
+    "docs/zju-courses/微机/note.md",
+    "docs/zju-courses/微机/作业题.md",
+    "docs/zju-courses/微机/单片机指令系统记忆.md",
+    "docs/zju-courses/微机/实验/实验.md",
+    "docs/zju-courses/微机/查表程序设计.md",
+    "docs/zju-courses/生物传感器测试与技术/note.md",
+    "docs/zju-courses/生物生产机器人/note.md",
+    "docs/zju-courses/农业物料学/农业物料学.md",
+    "docs/zju-courses/农业物料学/25-26期末回忆卷.md",
+    "docs/zju-courses/农业物料学/assets/作业3.jpg",
+    "docs/zju-courses/农业物料学/assets/作业1.png",
+    "docs/zju-courses/农业物料学/assets/实验.png",
+    "docs/zju-courses/农业物料学/assets/热学特性.png",
+    "docs/zju-courses/农业生物系统传输过程/期末重点.md",
+    "docs/zju-courses/农业生物系统传输过程/工热例题.md",
+    "docs/zju-courses/农业生物系统传输过程/工流例题.md",
+    "docs/zju-courses/农业生物系统传输过程/工流.md",
+    "docs/zju-courses/农业生物系统传输过程/工传.md",
+    "docs/zju-courses/化妆品工艺学/化妆品工艺学.md",
+    "docs/zju-courses/发展心理学/index.md",
+    "docs/zju-courses/发展心理学/发展心理学复习资料.pdf",
+    "docs/zju-courses/发展心理学/期末复习笔记.md",
+    "docs/zju-courses/发展心理学/分工.md",
     "docs/zju-courses/社会心理学/note.md",
+    "docs/scholar/实验方案整理/实验方案整理(1).canvas",
+    "docs/scholar/实验方案整理/实行方案.canvas",
+    "docs/scholar/实验方案整理/实行方案和创新点.md",
+    "docs/scholar/实验方案整理",
+    "docs/scholar/实行方案.canvas",
     "docs/zju-courses/社会心理学/assets/note-14.png",
     "docs/zju-courses/社会心理学/assets/note-13.png",
     "docs/zju-courses/社会心理学/assets/note-12.png",
     "docs/zju-courses/社会心理学/assets/note-11.png",
     "docs/zju-courses/社会心理学/assets/note-10.png",
-    "docs/zju-courses/社会心理学/assets/note-9.png",
-    "docs/zju-courses/社会心理学/assets/note-8.png",
-    "docs/zju-courses/社会心理学/assets/note-7.png",
-    "docs/zju-courses/社会心理学/assets/note-6.png",
-    "docs/zju-courses/发展心理学/index.md",
-    "docs/zju-courses/机械制造基础/note.md",
-    "docs/zju-courses/生物生产机器人/note.md",
-    "docs/zju-courses/生物传感器测试与技术/note.md",
-    "docs/zju-courses/生物生产机器人/assets/note-13.png",
     "docs/zju-courses/机械制造基础/ppt/机械制造基础 - 学在浙大.pdf",
     "docs/zju-courses/生物传感器测试与技术/assets",
-    "docs/zju-courses/微机/2026-2027 微机原理及应用回忆卷.md",
-    "docs/zju-courses/微机/微机复习.md",
     "docs/zju-courses/微机/ppt/N第二章 单片机结构.pdf",
     "docs/zju-courses/微机/ppt/N第四章  汇编语言程序设计.pdf",
     "docs/zju-courses/微机/ppt/N第一章 诸论.pdf",
     "docs/zju-courses/微机/ppt/N第三章 单片机指令系统.pdf",
-    "docs/zju-courses/微机/ppt/N第五章 单片机内部资源.pdf",
-    "docs/others/知识库/food/杭州美食.md",
-    "docs/zju-courses/微机/单片机指令系统记忆.md",
-    "docs/zju-courses/微机/ppt/N第六章 单片机系统扩展.pdf",
-    "docs/zju-courses/微机/note.md",
-    "docs/zju-courses/微机/作业题.md",
-    "docs/zju-courses/具身智能导论/assets",
-    "docs/zju-courses/具身智能导论",
-    "docs/zju-courses/微机/查表程序设计.md",
-    "docs/zju-courses/习概/note.md",
-    "docs/zju-courses/化妆品工艺学/化妆品工艺学.md",
-    "docs/others/moments/moments.md",
-    "docs/cs/cs231n/note.md",
-    "docs/zju-courses/机械设计基础/note.md",
-    "docs/others/知识库/网络/住宅IP.md",
-    "docs/robotic/ros2/ros2.md"
+    "docs/zju-courses/微机/ppt/N第五章 单片机内部资源.pdf"
   ]
 }
