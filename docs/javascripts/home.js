@@ -58,13 +58,10 @@ function initHomeExperience() {
   const hero = shell.querySelector("[data-home-hero]");
 
   const quotes = [
-    { text: "二泉映月，他才不管红与不红。", source: "个人碎碎念" },
-    { text: "人生不是由别人赋予的，而是由自己选择的。", source: "《被讨厌的勇气》" },
-    { text: "决定自己人生的是活在“此时此刻”的你自己。", source: "《被讨厌的勇气》" },
-    { text: "健全的自卑感，不是来自与别人的比较。", source: "《被讨厌的勇气》" },
-    { text: "改变要承担代价和风险，但原地不动也有代价。", source: "读书时想到的" },
-    { text: "太多对确定性的追求，有时也会阻碍改变。", source: "读书时想到的" },
-    { text: "这里记录课程笔记和生活片段，写着玩玩啦。", source: "个人碎碎念" },
+    { text: "二泉映月，他才不管红与不红。", source: "南音" },
+    { text: "全世界的水都会重逢，北冰洋与尼罗河会在湿云中交融。", source: "《克林索尔的最后夏天》" },
+    { text: "带不走的丢不掉的 让大雨侵蚀吧", source: "鱼" },
+    { text: "早岁已知世事艰，仍许飞鸿荡云间", source: "大爱" },
   ];
   const quoteButton = shell.querySelector("[data-home-quote-toggle]");
   const quoteText = shell.querySelector("[data-home-quote]");
