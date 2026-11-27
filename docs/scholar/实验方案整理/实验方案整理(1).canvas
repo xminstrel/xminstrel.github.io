@@ -62,6 +62,36 @@
 			"height":60
 		},
 		{
+			"id":"1ed9f9228cd42281",
+			"type":"text",
+			"text":"仿真波纹管形态变化",
+			"styleAttributes":{"textAlign":"center"},
+			"x":420,
+			"y":-300,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"2d855280bc907ac5",
+			"type":"text",
+			"text":"仿真电容-角度数据",
+			"styleAttributes":{},
+			"x":80,
+			"y":-700,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"f2fad454a3c3e0d9",
+			"type":"text",
+			"text":"实际电容-角度数据",
+			"styleAttributes":{"textAlign":"center"},
+			"x":80,
+			"y":-980,
+			"width":260,
+			"height":60
+		},
+		{
 			"id":"afcc53deffdc3a5e",
 			"type":"text",
 			"text":"电容-角度映射关系",
@@ -122,16 +152,6 @@
 			"height":60
 		},
 		{
-			"id":"1ed9f9228cd42281",
-			"type":"text",
-			"text":"仿真波纹管形态变化",
-			"styleAttributes":{"textAlign":"center"},
-			"x":420,
-			"y":-300,
-			"width":260,
-			"height":60
-		},
-		{
 			"id":"2d906ef9b89a838e",
 			"type":"text",
 			"text":"仿真三维参数",
@@ -158,26 +178,6 @@
 			"styleAttributes":{"textAlign":"center"},
 			"x":420,
 			"y":140,
-			"width":260,
-			"height":60
-		},
-		{
-			"id":"2d855280bc907ac5",
-			"type":"text",
-			"text":"仿真电容-角度数据",
-			"styleAttributes":{},
-			"x":80,
-			"y":-700,
-			"width":260,
-			"height":60
-		},
-		{
-			"id":"f2fad454a3c3e0d9",
-			"type":"text",
-			"text":"实际电容-角度数据",
-			"styleAttributes":{"textAlign":"center"},
-			"x":80,
-			"y":-980,
 			"width":260,
 			"height":60
 		},

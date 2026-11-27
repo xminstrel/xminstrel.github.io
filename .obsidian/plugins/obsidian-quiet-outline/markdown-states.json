@@ -4626,22 +4626,23 @@
     "expandedKeys": []
   },
   "docs/zju-courses/机械制造基础/note.md": {
-    "scroll": 458.1393229166667,
+    "scroll": 515.2225498786735,
     "cursor": {
       "from": {
-        "line": 472,
-        "ch": 13
+        "line": 515,
+        "ch": 23
       },
       "to": {
-        "line": 472,
-        "ch": 13
+        "line": 515,
+        "ch": 23
       }
     },
     "expandedKeys": [
       "item-1-0",
       "item-2-2",
       "item-2-6",
-      "item-2-13"
+      "item-2-13",
+      "item-2-18"
     ]
   },
   "docs/zju-courses/化妆品工艺学/化妆品工艺学.md": {
@@ -4673,7 +4674,7 @@
     "expandedKeys": []
   },
   "docs/zju-courses/习概/note.md": {
-    "scroll": 12.339506172839506,
+    "scroll": 18.91604938271605,
     "cursor": {
       "from": {
         "line": 29,
@@ -4723,14 +4724,14 @@
     "expandedKeys": []
   },
   "docs/cs/cs231n/note.md": {
-    "scroll": 249.47216044175167,
+    "scroll": 402.0830078125,
     "cursor": {
       "from": {
-        "line": 231,
+        "line": 413,
         "ch": 0
       },
       "to": {
-        "line": 231,
+        "line": 413,
         "ch": 0
       }
     },
@@ -4786,14 +4787,14 @@
     "expandedKeys": []
   },
   "docs/zju-courses/机械设计基础/note.md": {
-    "scroll": 62.84834654653473,
+    "scroll": 103.13736979166667,
     "cursor": {
       "from": {
-        "line": 89,
+        "line": 125,
         "ch": 0
       },
       "to": {
-        "line": 89,
+        "line": 125,
         "ch": 0
       }
     },
@@ -4972,15 +4973,15 @@
     "expandedKeys": []
   },
   "docs/scholar/idea.md": {
-    "scroll": 64.708984375,
+    "scroll": 0,
     "cursor": {
       "from": {
-        "line": 140,
-        "ch": 20
+        "line": 147,
+        "ch": 22
       },
       "to": {
-        "line": 140,
-        "ch": 20
+        "line": 147,
+        "ch": 22
       }
     },
     "expandedKeys": []
@@ -5028,14 +5029,14 @@
     "expandedKeys": []
   },
   "docs/scholar/记录.md": {
-    "scroll": 0,
+    "scroll": 0.025252525252525252,
     "cursor": {
       "from": {
-        "line": 9,
+        "line": 11,
         "ch": 0
       },
       "to": {
-        "line": 9,
+        "line": 11,
         "ch": 0
       }
     },
@@ -5145,15 +5146,15 @@
     "expandedKeys": []
   },
   "docs/zju-courses/具身智能导论/note.md": {
-    "scroll": 18.114695340501793,
+    "scroll": 20.53768447636335,
     "cursor": {
       "from": {
-        "line": 28,
-        "ch": 0
+        "line": 34,
+        "ch": 22
       },
       "to": {
-        "line": 28,
-        "ch": 0
+        "line": 34,
+        "ch": 22
       }
     },
     "expandedKeys": [
@@ -5203,29 +5204,29 @@
     "expandedKeys": []
   },
   "docs/zju-courses/生物传感器测试与技术/note.md": {
-    "scroll": 5.890130427084768,
+    "scroll": 9.390299479166666,
     "cursor": {
       "from": {
-        "line": 7,
+        "line": 32,
         "ch": 0
       },
       "to": {
-        "line": 7,
+        "line": 32,
         "ch": 0
       }
     },
     "expandedKeys": []
   },
   "docs/scholar/实验方案整理/波纹管驱动方式.md": {
-    "scroll": 0,
+    "scroll": 0.2276679841897233,
     "cursor": {
       "from": {
-        "line": 4,
-        "ch": 0
+        "line": 1,
+        "ch": 5739
       },
       "to": {
-        "line": 4,
-        "ch": 0
+        "line": 1,
+        "ch": 5739
       }
     },
     "expandedKeys": []
@@ -5259,14 +5260,14 @@
     "expandedKeys": []
   },
   "docs/scholar/论文阅读/未命名.md": {
-    "scroll": 0,
+    "scroll": 0.005847953216374269,
     "cursor": {
       "from": {
-        "line": 0,
+        "line": 3,
         "ch": 0
       },
       "to": {
-        "line": 0,
+        "line": 3,
         "ch": 0
       }
     },
@@ -5281,6 +5282,125 @@
       },
       "to": {
         "line": 2,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/scholar/论文阅读/Unsupervised Sim-to-Real Adaptation of Soft Robot Proprioception Using a Dual Cross-Modal Autoencoder.md": {
+    "scroll": 0.005847953216374269,
+    "cursor": {
+      "from": {
+        "line": 3,
+        "ch": 0
+      },
+      "to": {
+        "line": 3,
+        "ch": 0
+      }
+    },
+    "expandedKeys": [
+      "item-1-3",
+      "item-1-10",
+      "item-2-11",
+      "item-1-15",
+      "item-1-18",
+      "item-2-22",
+      "item-1-21",
+      "item-2-26",
+      "item-1-30",
+      "item-1-33",
+      "item-2-34",
+      "item-2-37",
+      "item-1-57",
+      "item-1-53",
+      "item-2-46",
+      "item-1-1"
+    ]
+  },
+  "docs/scholar/论文阅读/SofaGym An Open Platform for Reinforcement Learning Based on Soft Robot Simulations.md": {
+    "scroll": 0.9234972677595629,
+    "cursor": {
+      "from": {
+        "line": 8,
+        "ch": 17
+      },
+      "to": {
+        "line": 8,
+        "ch": 17
+      }
+    },
+    "expandedKeys": [
+      "item-1-0"
+    ]
+  },
+  "docs/scholar/论文阅读/Bridging High-Fidelity Simulations and Physics-Based Learning using a Surrogate Model for Soft Robot Control.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 5,
+        "ch": 0
+      },
+      "to": {
+        "line": 5,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/scholar/论文阅读/Do Rigid-Body Simulators Dream of Soft Robots? Learning Contact-Rich Manipulation for Tendon-Driven Continuum Robots.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 4,
+        "ch": 17
+      },
+      "to": {
+        "line": 4,
+        "ch": 17
+      }
+    },
+    "expandedKeys": [
+      "item-1-0"
+    ]
+  },
+  "docs/scholar/论文阅读/A Capacitive Tactile Sensor Digital Twin for Real-Time Synthetic Data Generation and Sim-to-Real Transfer in NVIDIA Isaac Sim.md": {
+    "scroll": 0.005847953216374269,
+    "cursor": {
+      "from": {
+        "line": 1,
+        "ch": 0
+      },
+      "to": {
+        "line": 1,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/scholar/论文阅读/A Deep Learning Framework for Soft Robots with Synthetic Data.md": {
+    "scroll": 0.005847953216374269,
+    "cursor": {
+      "from": {
+        "line": 5,
+        "ch": 0
+      },
+      "to": {
+        "line": 5,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/scholar/论文阅读/Robotic perception and manipulation of deformable linear objects A survey.md": {
+    "scroll": 0.005847953216374269,
+    "cursor": {
+      "from": {
+        "line": 3,
+        "ch": 0
+      },
+      "to": {
+        "line": 3,
         "ch": 0
       }
     },

@@ -139,3 +139,10 @@ flowchart TD
 real to sim to real
 
 ![](assets/idea.png)
+
+---
+我们的电极需不需要再处理一下
+
+![](assets/idea-1.png)
+
+![](assets/idea-2.png)

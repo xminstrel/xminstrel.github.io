@@ -471,3 +471,46 @@ EI：下偏差
 ![](assets/note-55.png)
 
 >  这里注意箭头指向要素尺寸线还是和尺寸钱错开，指在延长线上
+
+
+
+
+!!! note "注意"
+	这题可能会考
+
+位制度、同轴度、对称度
+
+
+![](assets/note-56.png)
+
+
+练习
+
+![](assets/a729ea911f7f7b273fa916e24ea2f2aa.png)
+
+>  被测要素、形位公差符号，什么含义
+
+
+### 表面粗糙度
+
+
+
+
+![](assets/note-57.png)
+
+> 红色字体要求
+
+
+
+![](assets/note-58.png)
+
+>  考尺寸标注
+
+
+
+练习
+
+![](assets/note-59.png)
+
+
+![](assets/note-60.png)

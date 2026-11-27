@@ -394,3 +394,20 @@ CLIP
 文本编码器
 
 
+# 机器人学习
+
+问题建模
+
+Goal➡️State➡️Action➡️Reward
+
+
+机器人感知
+
+机器人算法
+
+强化学习 RL
+
+![](assets/note-72.png)
+
+
+像素动力学
