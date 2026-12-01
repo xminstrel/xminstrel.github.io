@@ -43,6 +43,8 @@ nav:
     - 强化学习: robotic/强化学习/强化学习.md
     - Esp32 入门: control/esp32/esp32.md
     - cs231n: cs/cs231n/note.md
+    - dive into deep learning: 
+      - cs/动手学深度学习/index.md
   - 🖼️ 其他笔记: 
     - moments: others/moments/moments.md
     - 杭州美食？: others/知识库/food/杭州美食.md

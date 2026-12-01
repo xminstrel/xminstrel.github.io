@@ -1589,15 +1589,15 @@
     ]
   },
   "docs/others/moments/moments.md": {
-    "scroll": 56.19615965963164,
+    "scroll": 58.1489516985138,
     "cursor": {
       "from": {
-        "line": 56,
-        "ch": 25
+        "line": 58,
+        "ch": 23
       },
       "to": {
-        "line": 56,
-        "ch": 25
+        "line": 58,
+        "ch": 23
       }
     },
     "expandedKeys": []
@@ -2614,7 +2614,7 @@
     ]
   },
   "docs/zju-courses/发展心理学/笔记2.md": {
-    "scroll": 529.9711627906977,
+    "scroll": 536.1534050179212,
     "cursor": {
       "from": {
         "line": 0,
@@ -2699,15 +2699,15 @@
     "expandedKeys": []
   },
   "docs/zju-courses/发展心理学/index.md": {
-    "scroll": 7.975260416666667,
+    "scroll": 23.243489583333332,
     "cursor": {
       "from": {
-        "line": 10,
-        "ch": 11
+        "line": 36,
+        "ch": 0
       },
       "to": {
-        "line": 10,
-        "ch": 11
+        "line": 36,
+        "ch": 0
       }
     },
     "expandedKeys": [
@@ -4626,7 +4626,7 @@
     "expandedKeys": []
   },
   "docs/zju-courses/机械制造基础/note.md": {
-    "scroll": 576.0541555191163,
+    "scroll": 576.0579090555772,
     "cursor": {
       "from": {
         "line": 583,
@@ -4638,13 +4638,7 @@
       }
     },
     "expandedKeys": [
-      "item-1-0",
-      "item-2-2",
-      "item-2-6",
-      "item-2-13",
-      "item-2-18",
-      "item-2-20",
-      "item-2-23"
+      "item-1-0"
     ]
   },
   "docs/zju-courses/化妆品工艺学/化妆品工艺学.md": {
@@ -5734,6 +5728,76 @@
       "to": {
         "line": 6,
         "ch": 22
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/cs/未命名.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/cs/动手学深度学习/未命名.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/cs/动手学深度学习/MLP.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 1,
+        "ch": 0
+      },
+      "to": {
+        "line": 1,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/cs/动手学深度学习/index.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 5,
+        "ch": 0
+      },
+      "to": {
+        "line": 5,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/cs/动手学深度学习/MLP 多层感知机.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 4,
+        "ch": 3
+      },
+      "to": {
+        "line": 4,
+        "ch": 3
       }
     },
     "expandedKeys": []

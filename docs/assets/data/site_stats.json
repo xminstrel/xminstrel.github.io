@@ -1,11 +1,83 @@
 {
-  "article_count": 26,
+  "article_count": 27,
   "section_count": 6,
-  "total_words": 54773,
+  "total_words": 55337,
   "total_word_count": "5.5 万字",
-  "updated": "2026-11-14T15:13:19+00:00",
-  "date": "2026-11-14",
+  "updated": "2026-12-01T08:34:48+00:00",
+  "date": "2026-12-01",
   "random_pages": [
+    {
+      "src": "zju-courses/机械制造基础/note.md",
+      "title": "机械制造基础",
+      "url": "zju-courses/机械制造基础/note/",
+      "section": "ZJU-Courses",
+      "updated": "2026-12-01T08:34:48+00:00",
+      "date": "2026-12-01",
+      "created": "2026-09-17T10:49:17+00:00",
+      "words": 1946,
+      "word_count": "1,946 字",
+      "minutes": 5
+    },
+    {
+      "src": "others/moments/moments.md",
+      "title": "moments",
+      "url": "others/moments/moments/",
+      "section": "其他",
+      "updated": "2026-12-01T08:34:48+00:00",
+      "date": "2026-12-01",
+      "created": "2026-04-21T13:26:44+00:00",
+      "words": 141,
+      "word_count": "141 字",
+      "minutes": 1
+    },
+    {
+      "src": "others/知识库/food/杭州美食.md",
+      "title": "杭州美食？",
+      "url": "others/知识库/food/杭州美食/",
+      "section": "其他",
+      "updated": "2026-12-01T08:34:48+00:00",
+      "date": "2026-12-01",
+      "created": "2026-05-28T12:27:20+00:00",
+      "words": 572,
+      "word_count": "572 字",
+      "minutes": 2
+    },
+    {
+      "src": "zju-courses/具身智能导论/note.md",
+      "title": "具身智能导论",
+      "url": "zju-courses/具身智能导论/note/",
+      "section": "ZJU-Courses",
+      "updated": "2026-11-27T06:52:49+00:00",
+      "date": "2026-11-27",
+      "created": "2026-11-13T12:14:57+00:00",
+      "words": 55,
+      "word_count": "55 字",
+      "minutes": 1
+    },
+    {
+      "src": "cs/cs231n/note.md",
+      "title": "感知和理解视觉世界",
+      "url": "cs/cs231n/note/",
+      "section": "cs",
+      "updated": "2026-11-27T06:52:49+00:00",
+      "date": "2026-11-27",
+      "created": "2026-09-17T10:49:17+00:00",
+      "words": 935,
+      "word_count": "935 字",
+      "minutes": 3
+    },
+    {
+      "src": "zju-courses/社会心理学/note.md",
+      "title": "社会心理学",
+      "url": "zju-courses/社会心理学/note/",
+      "section": "ZJU-Courses",
+      "updated": "2026-11-21T02:26:58+00:00",
+      "date": "2026-11-21",
+      "created": "2026-09-17T10:49:17+00:00",
+      "words": 248,
+      "word_count": "248 字",
+      "minutes": 1
+    },
     {
       "src": "zju-courses/微机/微机复习.md",
       "title": "微机复习",
@@ -17,42 +89,6 @@
       "words": 2697,
       "word_count": "2,697 字",
       "minutes": 7
-    },
-    {
-      "src": "zju-courses/社会心理学/note.md",
-      "title": "社会心理学",
-      "url": "zju-courses/社会心理学/note/",
-      "section": "ZJU-Courses",
-      "updated": "2026-11-13T12:14:57+00:00",
-      "date": "2026-11-13",
-      "created": "2026-09-17T10:49:17+00:00",
-      "words": 213,
-      "word_count": "213 字",
-      "minutes": 1
-    },
-    {
-      "src": "others/moments/moments.md",
-      "title": "moments",
-      "url": "others/moments/moments/",
-      "section": "其他",
-      "updated": "2026-11-11T03:35:11+00:00",
-      "date": "2026-11-11",
-      "created": "2026-04-21T13:26:44+00:00",
-      "words": 135,
-      "word_count": "135 字",
-      "minutes": 1
-    },
-    {
-      "src": "others/知识库/food/杭州美食.md",
-      "title": "杭州美食？",
-      "url": "others/知识库/food/杭州美食/",
-      "section": "其他",
-      "updated": "2026-11-11T03:35:11+00:00",
-      "date": "2026-11-11",
-      "created": "2026-05-28T12:27:20+00:00",
-      "words": 456,
-      "word_count": "456 字",
-      "minutes": 2
     },
     {
       "src": "zju-courses/微机/note.md",
@@ -67,18 +103,6 @@
       "minutes": 9
     },
     {
-      "src": "cs/cs231n/note.md",
-      "title": "感知和理解视觉世界",
-      "url": "cs/cs231n/note/",
-      "section": "cs",
-      "updated": "2026-10-31T10:28:36+00:00",
-      "date": "2026-10-31",
-      "created": "2026-09-17T10:49:17+00:00",
-      "words": 902,
-      "word_count": "902 字",
-      "minutes": 3
-    },
-    {
       "src": "robotic/ros2/ros2.md",
       "title": "ros2",
       "url": "robotic/ros2/ros2/",
@@ -89,18 +113,6 @@
       "words": 313,
       "word_count": "313 字",
       "minutes": 1
-    },
-    {
-      "src": "zju-courses/机械制造基础/note.md",
-      "title": "机械制造基础",
-      "url": "zju-courses/机械制造基础/note/",
-      "section": "ZJU-Courses",
-      "updated": "2026-10-27T02:54:32+00:00",
-      "date": "2026-10-27",
-      "created": "2026-09-17T10:49:17+00:00",
-      "words": 1627,
-      "word_count": "1,627 字",
-      "minutes": 5
     },
     {
       "src": "control/esp32/esp32.md",
@@ -321,6 +333,78 @@
   ],
   "pages": [
     {
+      "src": "zju-courses/机械制造基础/note.md",
+      "title": "机械制造基础",
+      "url": "zju-courses/机械制造基础/note/",
+      "section": "ZJU-Courses",
+      "updated": "2026-12-01T08:34:48+00:00",
+      "date": "2026-12-01",
+      "created": "2026-09-17T10:49:17+00:00",
+      "words": 1946,
+      "word_count": "1,946 字",
+      "minutes": 5
+    },
+    {
+      "src": "others/moments/moments.md",
+      "title": "moments",
+      "url": "others/moments/moments/",
+      "section": "其他",
+      "updated": "2026-12-01T08:34:48+00:00",
+      "date": "2026-12-01",
+      "created": "2026-04-21T13:26:44+00:00",
+      "words": 141,
+      "word_count": "141 字",
+      "minutes": 1
+    },
+    {
+      "src": "others/知识库/food/杭州美食.md",
+      "title": "杭州美食？",
+      "url": "others/知识库/food/杭州美食/",
+      "section": "其他",
+      "updated": "2026-12-01T08:34:48+00:00",
+      "date": "2026-12-01",
+      "created": "2026-05-28T12:27:20+00:00",
+      "words": 572,
+      "word_count": "572 字",
+      "minutes": 2
+    },
+    {
+      "src": "zju-courses/具身智能导论/note.md",
+      "title": "具身智能导论",
+      "url": "zju-courses/具身智能导论/note/",
+      "section": "ZJU-Courses",
+      "updated": "2026-11-27T06:52:49+00:00",
+      "date": "2026-11-27",
+      "created": "2026-11-13T12:14:57+00:00",
+      "words": 55,
+      "word_count": "55 字",
+      "minutes": 1
+    },
+    {
+      "src": "cs/cs231n/note.md",
+      "title": "感知和理解视觉世界",
+      "url": "cs/cs231n/note/",
+      "section": "cs",
+      "updated": "2026-11-27T06:52:49+00:00",
+      "date": "2026-11-27",
+      "created": "2026-09-17T10:49:17+00:00",
+      "words": 935,
+      "word_count": "935 字",
+      "minutes": 3
+    },
+    {
+      "src": "zju-courses/社会心理学/note.md",
+      "title": "社会心理学",
+      "url": "zju-courses/社会心理学/note/",
+      "section": "ZJU-Courses",
+      "updated": "2026-11-21T02:26:58+00:00",
+      "date": "2026-11-21",
+      "created": "2026-09-17T10:49:17+00:00",
+      "words": 248,
+      "word_count": "248 字",
+      "minutes": 1
+    },
+    {
       "src": "zju-courses/微机/微机复习.md",
       "title": "微机复习",
       "url": "zju-courses/微机/微机复习/",
@@ -331,42 +415,6 @@
       "words": 2697,
       "word_count": "2,697 字",
       "minutes": 7
-    },
-    {
-      "src": "zju-courses/社会心理学/note.md",
-      "title": "社会心理学",
-      "url": "zju-courses/社会心理学/note/",
-      "section": "ZJU-Courses",
-      "updated": "2026-11-13T12:14:57+00:00",
-      "date": "2026-11-13",
-      "created": "2026-09-17T10:49:17+00:00",
-      "words": 213,
-      "word_count": "213 字",
-      "minutes": 1
-    },
-    {
-      "src": "others/moments/moments.md",
-      "title": "moments",
-      "url": "others/moments/moments/",
-      "section": "其他",
-      "updated": "2026-11-11T03:35:11+00:00",
-      "date": "2026-11-11",
-      "created": "2026-04-21T13:26:44+00:00",
-      "words": 135,
-      "word_count": "135 字",
-      "minutes": 1
-    },
-    {
-      "src": "others/知识库/food/杭州美食.md",
-      "title": "杭州美食？",
-      "url": "others/知识库/food/杭州美食/",
-      "section": "其他",
-      "updated": "2026-11-11T03:35:11+00:00",
-      "date": "2026-11-11",
-      "created": "2026-05-28T12:27:20+00:00",
-      "words": 456,
-      "word_count": "456 字",
-      "minutes": 2
     },
     {
       "src": "zju-courses/微机/note.md",
@@ -381,18 +429,6 @@
       "minutes": 9
     },
     {
-      "src": "cs/cs231n/note.md",
-      "title": "感知和理解视觉世界",
-      "url": "cs/cs231n/note/",
-      "section": "cs",
-      "updated": "2026-10-31T10:28:36+00:00",
-      "date": "2026-10-31",
-      "created": "2026-09-17T10:49:17+00:00",
-      "words": 902,
-      "word_count": "902 字",
-      "minutes": 3
-    },
-    {
       "src": "robotic/ros2/ros2.md",
       "title": "ros2",
       "url": "robotic/ros2/ros2/",
@@ -403,18 +439,6 @@
       "words": 313,
       "word_count": "313 字",
       "minutes": 1
-    },
-    {
-      "src": "zju-courses/机械制造基础/note.md",
-      "title": "机械制造基础",
-      "url": "zju-courses/机械制造基础/note/",
-      "section": "ZJU-Courses",
-      "updated": "2026-10-27T02:54:32+00:00",
-      "date": "2026-10-27",
-      "created": "2026-09-17T10:49:17+00:00",
-      "words": 1627,
-      "word_count": "1,627 字",
-      "minutes": 5
     },
     {
       "src": "control/esp32/esp32.md",
