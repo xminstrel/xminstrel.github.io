@@ -450,12 +450,12 @@
     "scroll": 0,
     "cursor": {
       "from": {
-        "line": 8,
-        "ch": 205
+        "line": 0,
+        "ch": 0
       },
       "to": {
-        "line": 8,
-        "ch": 205
+        "line": 0,
+        "ch": 0
       }
     },
     "expandedKeys": []
@@ -1589,15 +1589,15 @@
     ]
   },
   "docs/others/moments/moments.md": {
-    "scroll": 52.332508680555556,
+    "scroll": 56.19615965963164,
     "cursor": {
       "from": {
-        "line": 52,
-        "ch": 48
+        "line": 56,
+        "ch": 25
       },
       "to": {
-        "line": 52,
-        "ch": 48
+        "line": 56,
+        "ch": 25
       }
     },
     "expandedKeys": []
@@ -3303,14 +3303,14 @@
     ]
   },
   "docs/others/知识库/food/杭州美食.md": {
-    "scroll": 12.328776041666666,
+    "scroll": 6.078383343539498,
     "cursor": {
       "from": {
-        "line": 14,
+        "line": 38,
         "ch": 0
       },
       "to": {
-        "line": 14,
+        "line": 38,
         "ch": 0
       }
     },
@@ -4626,15 +4626,15 @@
     "expandedKeys": []
   },
   "docs/zju-courses/机械制造基础/note.md": {
-    "scroll": 515.2225498786735,
+    "scroll": 576.0541555191163,
     "cursor": {
       "from": {
-        "line": 515,
-        "ch": 23
+        "line": 583,
+        "ch": 2
       },
       "to": {
-        "line": 515,
-        "ch": 23
+        "line": 583,
+        "ch": 2
       }
     },
     "expandedKeys": [
@@ -4642,7 +4642,9 @@
       "item-2-2",
       "item-2-6",
       "item-2-13",
-      "item-2-18"
+      "item-2-18",
+      "item-2-20",
+      "item-2-23"
     ]
   },
   "docs/zju-courses/化妆品工艺学/化妆品工艺学.md": {
@@ -4674,7 +4676,7 @@
     "expandedKeys": []
   },
   "docs/zju-courses/习概/note.md": {
-    "scroll": 18.91604938271605,
+    "scroll": 14.998765432098766,
     "cursor": {
       "from": {
         "line": 29,
@@ -4787,7 +4789,7 @@
     "expandedKeys": []
   },
   "docs/zju-courses/机械设计基础/note.md": {
-    "scroll": 103.13736979166667,
+    "scroll": 109.70768229166667,
     "cursor": {
       "from": {
         "line": 125,
@@ -4804,7 +4806,7 @@
     ]
   },
   "docs/others/保研计划/未命名.md": {
-    "scroll": 28.692708333333332,
+    "scroll": 339.72961240310076,
     "cursor": {
       "from": {
         "line": 835,
@@ -4816,27 +4818,31 @@
       }
     },
     "expandedKeys": [
-      "item-1-0",
       "item-1-2",
-      "item-1-4"
+      "item-1-0",
+      "item-1-4",
+      "item-1-7",
+      "item-1-10",
+      "item-2-17",
+      "item-1-16"
     ]
   },
   "docs/others/保研计划/plan.md": {
-    "scroll": 35.50621930216241,
+    "scroll": 39.533854166666664,
     "cursor": {
       "from": {
-        "line": 54,
-        "ch": 0
+        "line": 42,
+        "ch": 25
       },
       "to": {
-        "line": 54,
-        "ch": 0
+        "line": 42,
+        "ch": 25
       }
     },
     "expandedKeys": []
   },
   "docs/zju-courses/生物生产机器人/note.md": {
-    "scroll": 46.900517278157,
+    "scroll": 16.984049479166668,
     "cursor": {
       "from": {
         "line": 1,
@@ -4853,18 +4859,18 @@
     "scroll": 0,
     "cursor": {
       "from": {
-        "line": 1614,
-        "ch": 32
+        "line": 0,
+        "ch": 0
       },
       "to": {
-        "line": 1614,
-        "ch": 32
+        "line": 0,
+        "ch": 0
       }
     },
     "expandedKeys": []
   },
   "docs/others/保研计划/保研流程.md": {
-    "scroll": 562.9502958579882,
+    "scroll": 538.05078125,
     "cursor": {
       "from": {
         "line": 1614,
@@ -5146,7 +5152,7 @@
     "expandedKeys": []
   },
   "docs/zju-courses/具身智能导论/note.md": {
-    "scroll": 20.53768447636335,
+    "scroll": 20.345750138110645,
     "cursor": {
       "from": {
         "line": 34,
@@ -5402,6 +5408,332 @@
       "to": {
         "line": 3,
         "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "保研分享会.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 1,
+        "ch": 14
+      },
+      "to": {
+        "line": 1,
+        "ch": 14
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/others/保研计划/保研分享会.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 3,
+        "ch": 0
+      },
+      "to": {
+        "line": 3,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/scholar/实验方案讨论2.md": {
+    "scroll": 23.73447673495315,
+    "cursor": {
+      "from": {
+        "line": 31,
+        "ch": 61
+      },
+      "to": {
+        "line": 31,
+        "ch": 61
+      }
+    },
+    "expandedKeys": [
+      "item-3-0",
+      "item-3-6",
+      "item-3-3"
+    ]
+  },
+  "docs/scholar/积累.md": {
+    "scroll": 3.9166666666666665,
+    "cursor": {
+      "from": {
+        "line": 9,
+        "ch": 9
+      },
+      "to": {
+        "line": 9,
+        "ch": 9
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/scholar/2026-11-27.md": {
+    "scroll": 18.25,
+    "cursor": {
+      "from": {
+        "line": 35,
+        "ch": 0
+      },
+      "to": {
+        "line": 35,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/scholar/模版.md": {
+    "scroll": 12.033488372093023,
+    "cursor": {
+      "from": {
+        "line": 14,
+        "ch": 7
+      },
+      "to": {
+        "line": 14,
+        "ch": 7
+      }
+    },
+    "expandedKeys": [
+      "item-1-0"
+    ]
+  },
+  "docs/scholar/论文阅读/模版.md": {
+    "scroll": 12.033488372093023,
+    "cursor": {
+      "from": {
+        "line": 14,
+        "ch": 7
+      },
+      "to": {
+        "line": 14,
+        "ch": 7
+      }
+    },
+    "expandedKeys": [
+      "item-1-0"
+    ]
+  },
+  "docs/scholar/论文笔记/模版.md": {
+    "scroll": 18.748697916666668,
+    "cursor": {
+      "from": {
+        "line": 110,
+        "ch": 11
+      },
+      "to": {
+        "line": 110,
+        "ch": 11
+      }
+    },
+    "expandedKeys": [
+      "item-1-0"
+    ]
+  },
+  "docs/scholar/实验方案讨论1.md": {
+    "scroll": 27.879069271000105,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 449914
+      },
+      "to": {
+        "line": 0,
+        "ch": 449914
+      }
+    },
+    "expandedKeys": [
+      "item-3-0",
+      "item-3-3",
+      "item-3-8"
+    ]
+  },
+  "docs/scholar/论文笔记/模版 1.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 8
+      },
+      "to": {
+        "line": 0,
+        "ch": 8
+      }
+    },
+    "expandedKeys": [
+      "item-1-0"
+    ]
+  },
+  "docs/scholar/论文笔记/Coupling Field Simulation of Soft Capacitive  Sensors Toward Soft Robot Perception.md": {
+    "scroll": 68.80696614583333,
+    "cursor": {
+      "from": {
+        "line": 4,
+        "ch": 28
+      },
+      "to": {
+        "line": 4,
+        "ch": 28
+      }
+    },
+    "expandedKeys": [
+      "item-1-0"
+    ]
+  },
+  "docs/scholar/论文笔记/未命名.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/scholar/论文笔记/仿真数据生成.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 8,
+        "ch": 0
+      },
+      "to": {
+        "line": 8,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/scholar/论文笔记/real2sim校准.md": {
+    "scroll": 85.76089638157895,
+    "cursor": {
+      "from": {
+        "line": 92,
+        "ch": 28
+      },
+      "to": {
+        "line": 92,
+        "ch": 28
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/scholar/论文笔记/模型训练.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 21
+      },
+      "to": {
+        "line": 0,
+        "ch": 21
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/others/保研计划/随笔.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 5,
+        "ch": 8
+      },
+      "to": {
+        "line": 5,
+        "ch": 8
+      }
+    },
+    "expandedKeys": []
+  },
+  "不知道干啥请看这个.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 5,
+        "ch": 0
+      },
+      "to": {
+        "line": 5,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/scholar/论文笔记/A Capacitive Tactile Sensor Digital Twin for Real-Time Synthetic Data Generation and Sim-to-Real Transfer in NVIDIA Isaac Sim.md": {
+    "scroll": 31.033894984326018,
+    "cursor": {
+      "from": {
+        "line": 35,
+        "ch": 0
+      },
+      "to": {
+        "line": 35,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/scholar/论文笔记/index.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 4,
+        "ch": 0
+      },
+      "to": {
+        "line": 4,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/scholar/论文笔记/00 idea.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 5,
+        "ch": 27
+      },
+      "to": {
+        "line": 5,
+        "ch": 27
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/scholar/论文笔记/real2sim2real.md": {
+    "scroll": 2,
+    "cursor": {
+      "from": {
+        "line": 3,
+        "ch": 0
+      },
+      "to": {
+        "line": 3,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/zju-courses/机械设计基础/题目整理.md": {
+    "scroll": 4.209123786561767,
+    "cursor": {
+      "from": {
+        "line": 6,
+        "ch": 22
+      },
+      "to": {
+        "line": 6,
+        "ch": 22
       }
     },
     "expandedKeys": []
