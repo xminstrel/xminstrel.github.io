@@ -4,93 +4,113 @@
     "type": "split",
     "children": [
       {
-        "id": "500305a459e8456f",
+        "id": "310f3b53805ec2a9",
         "type": "tabs",
         "children": [
           {
-            "id": "9d5ade3c164c442b",
+            "id": "0fe732c45ecd528b",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/scholar/论文笔记/real2sim2real.md",
+                "file": "docs/zju-courses/社会心理学/note.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "real2sim2real"
+              "title": "note"
             }
           },
           {
-            "id": "41a6598c64cb87df",
+            "id": "e54a6775a5c1946e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/cs/动手学深度学习/MLP.md",
+                "file": "docs/zju-courses/机械设计基础/note.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "MLP"
+              "title": "note"
             }
           },
           {
-            "id": "bc2a36217d6ae169",
+            "id": "0aa2ff07450a76ec",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/zju-courses/机械设计基础/题目整理.md",
+                "file": "docs/zju-courses/具身智能导论/note.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "题目整理"
+              "title": "note"
             }
           },
           {
-            "id": "dcffe8325bcbe2ac",
+            "id": "4c0c924c49b2c280",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "docs/others/保研计划/随笔.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "随笔"
+            }
+          },
+          {
+            "id": "1d4c5ea7f7c689ee",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
                 "file": "docs/zju-courses/机械设计基础/ppt/齿轮传动-1.pdf",
-                "page": 18,
-                "left": -57,
-                "top": 177,
-                "zoom": 0.27499999999999997
+                "page": 20,
+                "left": -31,
+                "top": 5,
+                "zoom": 0.5078125
               },
               "icon": "lucide-file-text",
               "title": "齿轮传动-1"
             }
           },
           {
-            "id": "4a0fd473e9d40da2",
+            "id": "0a4a6bea4146a77d",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "新标签页"
+              "type": "pdf",
+              "state": {
+                "file": "docs/zju-courses/机械设计基础/ppt/齿轮传动-2.pdf",
+                "page": 22,
+                "left": -31,
+                "top": 197,
+                "zoom": 0.5078125
+              },
+              "icon": "lucide-file-text",
+              "title": "齿轮传动-2"
             }
           },
           {
-            "id": "95bed2ea6d195b20",
+            "id": "74a2ff3c5392abdc",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/cs/动手学深度学习/MLP.md",
+                "file": "docs/others/知识库/food/杭州美食.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "MLP"
+              "title": "杭州美食"
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -149,7 +169,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "a33e15a0d0342cde",
@@ -209,7 +230,8 @@
             "state": {
               "type": "backlink",
               "state": {
-                "collapseAll": false,
+                "file": "docs/zju-courses/机械设计基础/ppt/齿轮传动-2.pdf",
+                "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
@@ -309,54 +331,54 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "95bed2ea6d195b20",
+  "active": "74a2ff3c5392abdc",
   "lastOpenFiles": [
-    "docs/cs/动手学深度学习/index.md",
+    "docs/others/知识库/food/assets/826117be9323eb567d5cc10af8a02471.jpg",
+    "docs/others/知识库/food/assets/杭州美食.png",
+    "docs/others/知识库/food/assets/5e93f037586963bdf456da081477d000.jpg",
+    "docs/others/知识库/food/assets/e9c3cde4613a127a5cbf14a1c433bf0d.jpg",
+    "docs/others/知识库/food/assets/e41d4ac649067227420b4427c5904272.jpg",
+    "docs/zju-courses/机械设计基础/ppt/齿轮传动-2.pdf",
+    "docs/zju-courses/机械设计基础/ppt/齿轮传动-5.pdf",
+    "docs/zju-courses/机械设计基础/ppt/齿轮传动-3.pdf",
+    "docs/zju-courses/机械设计基础/ppt/齿轮传动-4.pdf",
+    "docs/zju-courses/机械设计基础/ppt/齿轮传动-1.pdf",
+    "docs/others/保研计划/随笔.md",
+    "docs/others/保研计划/保研流程.md",
+    "docs/others/保研计划/未命名.md",
+    "docs/others/保研计划/plan.md",
+    "docs/zju-courses/具身智能导论/note.md",
+    "docs/zju-courses/具身智能导论/assets/note-8.png",
+    "docs/zju-courses/具身智能导论/assets/note-7.png",
+    "docs/zju-courses/机械设计基础/note.md",
+    "docs/zju-courses/机械设计基础/assets/note-15.png",
+    "docs/zju-courses/机械设计基础/assets/note-14.png",
+    "docs/zju-courses/机械设计基础/assets/note-13.png",
+    "docs/zju-courses/机械设计基础/assets/note-12.png",
+    "docs/zju-courses/社会心理学/note.md",
+    "docs/scholar/论文笔记/real2sim2real.md",
     "docs/cs/动手学深度学习/MLP.md",
+    "docs/zju-courses/机械设计基础/题目整理.md",
+    "不知道干啥请看这个.md",
+    "docs/zju-courses/习概/note.md",
+    "docs/scholar/学习/双目视觉.md",
+    "docs/scholar/2026-11-27.md",
+    "docs/scholar/学习",
+    "docs/scholar/实验记录/波纹管参数.md",
+    "docs/scholar/实验记录",
+    "docs/cs/动手学深度学习/基础知识.md",
+    "docs/cs/动手学深度学习/index.md",
     "docs/zju-courses/发展心理学/笔记2.md",
     "docs/zju-courses/发展心理学/index.md",
     "docs/scholar/论文笔记/index.md",
-    "docs/zju-courses/机械设计基础/ppt/齿轮传动-1.pdf",
     "docs/zju-courses/机械制造基础/note.md",
     "docs/cs/动手学深度学习",
     "docs/cs/未命名.md",
     "docs/others/moments/moments.md",
-    "docs/others/moments/assets/moments-1.png",
-    "docs/others/moments/assets/moments.png",
-    "docs/zju-courses/机械制造基础/assets/note-64.png",
-    "docs/zju-courses/机械制造基础/assets/note-63.png",
-    "docs/zju-courses/机械制造基础/assets/note-62.png",
-    "docs/zju-courses/机械设计基础/题目整理.md",
-    "docs/zju-courses/机械制造基础/assets/note-61.png",
-    "docs/scholar/论文笔记/real2sim2real.md",
-    "docs/zju-courses/机械设计基础/assets/题目整理-1.png",
-    "docs/zju-courses/机械设计基础/assets/题目整理.png",
-    "不知道干啥请看这个.md",
-    "docs/zju-courses/机械设计基础/note.md",
-    "docs/scholar/论文笔记/assets/00 idea-1.png",
-    "docs/scholar/论文笔记/assets/00 idea.png",
     "docs/scholar/论文笔记/A Capacitive Tactile Sensor Digital Twin for Real-Time Synthetic Data Generation and Sim-to-Real Transfer in NVIDIA Isaac Sim.md",
     "docs/scholar/论文笔记/模型训练.md",
-    "docs/scholar/论文笔记/real2sim校准.md",
-    "docs/scholar/论文笔记/Coupling Field Simulation of Soft Capacitive  Sensors Toward Soft Robot Perception.md",
-    "docs/scholar/论文笔记/模版.md",
-    "docs/scholar/论文笔记/仿真数据生成.md",
-    "docs/zju-courses/习概/note.md",
-    "docs/zju-courses/生物生产机器人/note.md",
-    "docs/zju-courses/社会心理学/作业1/作业1.md",
-    "docs/zju-courses/化妆品工艺学/化妆品工艺学.md",
-    "课程回忆.md",
-    "docs/others/保研计划/随笔.md",
-    "docs/others/保研计划/未命名.md",
-    "docs/others/保研计划/plan.md",
     "docs/scholar/论文笔记/assets",
     "docs/scholar/论文笔记",
-    "docs/zju-courses/具身智能导论/具身导航.pdf",
-    "docs/zju-courses/机械设计基础/ppt/齿轮传动-4.pdf",
-    "docs/zju-courses/机械设计基础/ppt/平面机构的结构分析.pdf",
-    "docs/zju-courses/机械设计基础/ppt/螺纹联接与螺旋传动.pdf",
-    "docs/zju-courses/机械设计基础/ppt/链传动.pdf",
-    "docs/zju-courses/机械设计基础/ppt/带传动.pdf",
     "docs/scholar/实验方案整理/实验方案整理(1).canvas",
     "docs/scholar/实验方案整理/实行方案.canvas",
     "docs/scholar/实行方案.canvas"

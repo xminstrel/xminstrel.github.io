@@ -3303,15 +3303,15 @@
     ]
   },
   "docs/others/知识库/food/杭州美食.md": {
-    "scroll": 6.078383343539498,
+    "scroll": 39.63086758332787,
     "cursor": {
       "from": {
-        "line": 38,
-        "ch": 0
+        "line": 37,
+        "ch": 88
       },
       "to": {
-        "line": 38,
-        "ch": 0
+        "line": 37,
+        "ch": 88
       }
     },
     "expandedKeys": [
@@ -4670,7 +4670,7 @@
     "expandedKeys": []
   },
   "docs/zju-courses/习概/note.md": {
-    "scroll": 14.998765432098766,
+    "scroll": 18.262163835810334,
     "cursor": {
       "from": {
         "line": 29,
@@ -4751,21 +4751,22 @@
     "expandedKeys": []
   },
   "docs/zju-courses/社会心理学/note.md": {
-    "scroll": 100.8213348765432,
+    "scroll": 162.55533854166666,
     "cursor": {
       "from": {
-        "line": 112,
-        "ch": 23
+        "line": 168,
+        "ch": 0
       },
       "to": {
-        "line": 112,
-        "ch": 23
+        "line": 168,
+        "ch": 0
       }
     },
     "expandedKeys": [
       "item-1-0",
       "item-2-5",
-      "item-2-2"
+      "item-2-2",
+      "item-2-8"
     ]
   },
   "docs/zju-courses/机械设计基础/未命名.md": {
@@ -4783,20 +4784,21 @@
     "expandedKeys": []
   },
   "docs/zju-courses/机械设计基础/note.md": {
-    "scroll": 109.70768229166667,
+    "scroll": 169.14741970407795,
     "cursor": {
       "from": {
-        "line": 125,
-        "ch": 0
+        "line": 176,
+        "ch": 13
       },
       "to": {
-        "line": 125,
-        "ch": 0
+        "line": 176,
+        "ch": 13
       }
     },
     "expandedKeys": [
       "item-2-0",
-      "item-2-4"
+      "item-2-4",
+      "item-2-8"
     ]
   },
   "docs/others/保研计划/未命名.md": {
@@ -4822,7 +4824,7 @@
     ]
   },
   "docs/others/保研计划/plan.md": {
-    "scroll": 39.533854166666664,
+    "scroll": 38.30904947916667,
     "cursor": {
       "from": {
         "line": 42,
@@ -5146,15 +5148,15 @@
     "expandedKeys": []
   },
   "docs/zju-courses/具身智能导论/note.md": {
-    "scroll": 20.345750138110645,
+    "scroll": 39.16496250852079,
     "cursor": {
       "from": {
-        "line": 34,
-        "ch": 22
+        "line": 53,
+        "ch": 0
       },
       "to": {
-        "line": 34,
-        "ch": 22
+        "line": 45,
+        "ch": 0
       }
     },
     "expandedKeys": [
@@ -5467,7 +5469,7 @@
     "expandedKeys": []
   },
   "docs/scholar/2026-11-27.md": {
-    "scroll": 18.25,
+    "scroll": 26.043999284564478,
     "cursor": {
       "from": {
         "line": 35,
@@ -5638,12 +5640,12 @@
     "scroll": 0,
     "cursor": {
       "from": {
-        "line": 5,
-        "ch": 8
+        "line": 20,
+        "ch": 0
       },
       "to": {
-        "line": 5,
-        "ch": 8
+        "line": 20,
+        "ch": 0
       }
     },
     "expandedKeys": []
@@ -5719,15 +5721,15 @@
     "expandedKeys": []
   },
   "docs/zju-courses/机械设计基础/题目整理.md": {
-    "scroll": 4.209123786561767,
+    "scroll": 20.909608861564553,
     "cursor": {
       "from": {
-        "line": 6,
-        "ch": 22
+        "line": 25,
+        "ch": 0
       },
       "to": {
-        "line": 6,
-        "ch": 22
+        "line": 25,
+        "ch": 0
       }
     },
     "expandedKeys": []
@@ -5764,11 +5766,11 @@
     "scroll": 0,
     "cursor": {
       "from": {
-        "line": 1,
+        "line": 0,
         "ch": 0
       },
       "to": {
-        "line": 1,
+        "line": 0,
         "ch": 0
       }
     },
@@ -5798,6 +5800,76 @@
       "to": {
         "line": 4,
         "ch": 3
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/cs/动手学深度学习/基础知识.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/scholar/实验记录/未命名.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/scholar/实验记录/波纹管参数.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 3,
+        "ch": 12
+      },
+      "to": {
+        "line": 3,
+        "ch": 12
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/scholar/学习/未命名.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 0
+      },
+      "to": {
+        "line": 0,
+        "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/scholar/学习/双目视觉.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 7,
+        "ch": 0
+      },
+      "to": {
+        "line": 7,
+        "ch": 0
       }
     },
     "expandedKeys": []
