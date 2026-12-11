@@ -4626,19 +4626,20 @@
     "expandedKeys": []
   },
   "docs/zju-courses/机械制造基础/note.md": {
-    "scroll": 576.0579090555772,
+    "scroll": 598.2168079790687,
     "cursor": {
       "from": {
-        "line": 583,
-        "ch": 2
+        "line": 605,
+        "ch": 13
       },
       "to": {
-        "line": 583,
-        "ch": 2
+        "line": 605,
+        "ch": 13
       }
     },
     "expandedKeys": [
-      "item-1-0"
+      "item-1-0",
+      "item-2-25"
     ]
   },
   "docs/zju-courses/化妆品工艺学/化妆品工艺学.md": {
@@ -4751,15 +4752,15 @@
     "expandedKeys": []
   },
   "docs/zju-courses/社会心理学/note.md": {
-    "scroll": 156.79348597799077,
+    "scroll": 222.40036651234567,
     "cursor": {
       "from": {
-        "line": 168,
-        "ch": 0
+        "line": 225,
+        "ch": 23
       },
       "to": {
-        "line": 168,
-        "ch": 0
+        "line": 225,
+        "ch": 23
       }
     },
     "expandedKeys": [
@@ -4784,21 +4785,22 @@
     "expandedKeys": []
   },
   "docs/zju-courses/机械设计基础/note.md": {
-    "scroll": 169.14741970407795,
+    "scroll": 205.31720930232558,
     "cursor": {
       "from": {
-        "line": 176,
-        "ch": 13
+        "line": 217,
+        "ch": 23
       },
       "to": {
-        "line": 176,
-        "ch": 13
+        "line": 217,
+        "ch": 23
       }
     },
     "expandedKeys": [
       "item-2-0",
       "item-2-4",
-      "item-2-8"
+      "item-2-8",
+      "item-2-11"
     ]
   },
   "docs/others/保研计划/未命名.md": {
@@ -5898,6 +5900,20 @@
       "to": {
         "line": 5,
         "ch": 0
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/others/课程回忆.md": {
+    "scroll": 102.88834635416667,
+    "cursor": {
+      "from": {
+        "line": 103,
+        "ch": 111
+      },
+      "to": {
+        "line": 103,
+        "ch": 111
       }
     },
     "expandedKeys": []

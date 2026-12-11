@@ -166,3 +166,61 @@
 ![](assets/note-24.png)
 
 机会成本
+
+
+## 12.10
+
+顺序效应
+
+- 首因效应
+- 近因效应
+
+
+中心特质
+
+- 热情
+- 冷淡
+
+![](assets/note-28.png)
+
+
+消极偏差
+![](assets/note-25.png)
+
+沟通三明治原则：
+
+1. 陈述事实：今天做了鱼
+2. 赞美：好香啊
+3. 关爱：辛苦了
+
+
+刻板影响
+
+晕轮效应
+
+![](assets/note-27.png)
+
+![](assets/note-26.png)
+
+
+投射效应
+
+![](assets/note-29.png)
+
+
+归因
+
+
+![](assets/note-31.png)
+
+
+![](assets/note-30.png)
+
+![](assets/note-32.png)
+
+
+
+![](assets/note-33.png)
+
+
+![](assets/note-34.png)
