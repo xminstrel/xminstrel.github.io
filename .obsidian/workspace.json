@@ -4,37 +4,39 @@
     "type": "split",
     "children": [
       {
-        "id": "2f133e6666902835",
+        "id": "36c5753dab8b85c7",
         "type": "tabs",
         "children": [
           {
-            "id": "0117c4533cd327b4",
+            "id": "0e0d4459acd01865",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
-                "file": "docs/zju-courses/机械设计基础/ppt/螺纹联接与螺旋传动.pdf",
-                "page": 36,
-                "left": -19,
-                "top": 13,
-                "zoom": 0.8484375
+                "file": "docs/zju-courses/生物传感器与测试技术/ppt/[5]固定化技术.pdf",
+                "page": 10,
+                "left": -23,
+                "top": 41,
+                "zoom": 0.67734375
               },
               "icon": "lucide-file-text",
-              "title": "螺纹联接与螺旋传动"
+              "title": "[5]固定化技术"
             }
           },
           {
-            "id": "5d4b921c2033e188",
+            "id": "516945049d5d597f",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "docs/zju-courses/机械设计基础/note.md",
-                "mode": "source",
-                "source": false
+                "file": "docs/zju-courses/生物传感器与测试技术/ppt/[6]实验基本步骤-NEW.pdf",
+                "page": 29,
+                "left": -23,
+                "top": 275,
+                "zoom": 0.67734375
               },
-              "icon": "lucide-file",
-              "title": "note"
+              "icon": "lucide-file-text",
+              "title": "[6]实验基本步骤-NEW"
             }
           }
         ],
@@ -97,8 +99,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "a33e15a0d0342cde",
@@ -258,18 +259,27 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "5d4b921c2033e188",
+  "active": "516945049d5d597f",
   "lastOpenFiles": [
+    "tests/test_activity.py",
+    "docs/zju-courses/生物传感器与测试技术/ppt/[5]固定化技术.pdf",
+    "docs/zju-courses/机械制造基础/ppt/第9章 机械加工工艺的基本知识-16：9(4).pdf",
+    "docs/zju-courses/生物传感器与测试技术/ppt/[4]生物传感器-概念-new.pdf",
+    "docs/zju-courses/生物传感器与测试技术/ppt/[3]常用传感器原理-NEW.pdf",
+    "docs/zju-courses/生物传感器与测试技术/ppt/[2]传感器概要-NEW.pdf",
+    "docs/zju-courses/生物传感器与测试技术/ppt/[1]课程和背景-NEW.pdf",
+    "docs/zju-courses/机械设计基础/ppt/平面连杆机构.pdf",
+    "docs/zju-courses/生物传感器与测试技术/ppt/[6]实验基本步骤-NEW.pdf",
+    "docs/zju-courses/生物传感器与测试技术/ppt",
+    "docs/zju-courses/机械制造基础/ppt/机械制造基础-3-铁碳合金.pdf",
+    "docs/zju-courses/机械制造基础/note.md",
+    "docs/zju-courses/具身智能导论/note.md",
+    "docs/zju-courses/习概/note.md",
+    "docs/zju-courses/机械设计基础/note.md",
+    "docs/zju-courses/机械设计基础/assets/note-18.png",
     "docs/zju-courses/机械设计基础/assets/note-17.png",
     "docs/zju-courses/机械设计基础/assets/note-16.png",
-    "docs/zju-courses/机械设计基础/ppt/齿轮传动-5.pdf",
-    "docs/zju-courses/机械设计基础/note.md",
     "docs/zju-courses/社会心理学/note.md",
-    "docs/zju-courses/机械制造基础/note.md",
-    "docs/zju-courses/机械制造基础/ppt/机械制造基础-4-钢的热处理-1.pdf",
-    "docs/zju-courses/机械制造基础/ppt/机械制造基础-3-铁碳合金.pdf",
-    "docs/zju-courses/机械制造基础/ppt/机械制造基础 - 学在浙大.pdf",
-    "docs/zju-courses/机械制造基础/ppt/第1章 金属材料的力学性能-s(6).pdf",
     "docs/zju-courses/社会心理学/assets/note-34.png",
     "docs/zju-courses/社会心理学/assets/note-33.png",
     "docs/zju-courses/社会心理学/assets/note-32.png",
@@ -277,24 +287,16 @@
     "docs/zju-courses/社会心理学/assets/note-30.png",
     "docs/zju-courses/社会心理学/assets/note-29.png",
     "docs/zju-courses/社会心理学/assets/note-28.png",
-    "docs/zju-courses/社会心理学/assets/note-27.png",
-    "docs/zju-courses/社会心理学/assets/note-26.png",
-    "docs/zju-courses/机械设计基础/ppt/螺纹联接与螺旋传动.pdf",
-    "docs/zju-courses/机械设计基础/ppt/齿轮系.pdf",
-    "docs/zju-courses/机械设计基础/ppt/齿轮传动-1.pdf",
-    "docs/zju-courses/机械设计基础/ppt/齿轮传动-2.pdf",
     "docs/robotic/论文/note.md",
     "docs/others/课程回忆.md",
     "docs/others/不知道干啥请看这个.md",
     "docs/others/知识库/灵感/灵感.md",
-    "docs/zju-courses/机械设计基础/ppt/齿轮传动-3.pdf",
     "docs/scholar/实验方案整理/实行方案和创新点.md",
     "docs/robotic/未命名.md",
     "docs/scholar/实验方案整理/实验方案整理(1).canvas",
     "docs/scholar/实验方案整理/三维重建参数.md",
     "docs/scholar/实验方案整理/波纹管驱动方式.md",
     "docs/others/知识库/food/杭州美食.md",
-    "docs/zju-courses/具身智能导论/note.md",
     "docs/others/保研计划/随笔.md",
     "docs/others/保研计划/保研流程.md",
     "docs/others/保研计划/未命名.md",
@@ -302,7 +304,6 @@
     "docs/scholar/论文笔记/real2sim2real.md",
     "docs/cs/动手学深度学习/MLP.md",
     "docs/zju-courses/机械设计基础/题目整理.md",
-    "docs/zju-courses/习概/note.md",
     "docs/scholar/学习/双目视觉.md",
     "docs/scholar/2026-11-27.md",
     "docs/scholar/实验记录/波纹管参数.md",

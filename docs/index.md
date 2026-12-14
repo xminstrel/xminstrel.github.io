@@ -50,15 +50,32 @@ comments: false
   <span class="home-float-label home-float-label--course">ZJU Courses</span>
   <span class="home-float-label home-float-label--robot">Robotics</span>
   <span class="home-float-label home-float-label--notes">Notes &amp; Life</span>
-  <div class="home-quote" aria-live="polite" aria-atomic="true">
-    <span aria-hidden="true">“</span>
-    <div class="home-quote__copy">
-      <p id="home-quote-text" data-home-quote>二泉映月，他才不管红与不红。</p>
-      <small data-home-quote-source>个人碎碎念</small>
-    </div>
+<div class="home-quote" aria-live="polite" aria-atomic="true">
+  <span aria-hidden="true">“</span>
+  <div class="home-quote__copy">
+    <p id="home-quote-text" data-home-quote>二泉映月，他才不管红与不红。</p>
+    <small data-home-quote-source>个人碎碎念</small>
   </div>
 </div>
+</div>
 
+</section>
+
+<section class="home-activity home-reveal" data-home-activity aria-labelledby="activity-title" hidden>
+  <div class="home-activity__header">
+    <h2 id="activity-title">写作足迹</h2>
+    <span class="home-activity__summary" data-activity-summary></span>
+    <span class="home-activity__legend" aria-label="每日笔记更新次数，从 0 次到 4 次及以上">
+      少 <i data-level="0"></i><i data-level="1"></i><i data-level="2"></i><i data-level="3"></i><i data-level="4"></i> 多
+    </span>
+  </div>
+  <div class="home-activity__calendar">
+    <span class="home-activity__weekdays" aria-hidden="true"><span>一</span><span>三</span><span>五</span><span>日</span></span>
+    <span class="home-activity__scroll">
+      <span class="home-activity__grid" data-activity-grid role="group" aria-label="近一年的笔记更新，使用左右方向键按周、上下方向键按天浏览"></span>
+    </span>
+  </div>
+  <span class="home-activity__tooltip" data-activity-tooltip aria-hidden="true" hidden></span>
 </section>
 
 <section class="home-section home-updates-section home-reveal" markdown>

@@ -4,13 +4,14 @@ import json
 import math
 import re
 import subprocess
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 
 SITE_STATS_PATH = Path("assets/data/site_stats.json")
 SKIP_FILES = {"index.md", "about_me.md"}
 ARTICLE_MIN_WORDS = 20
+BEIJING_TZ = timezone(timedelta(hours=8))
 _PAGE_DATES: dict[str, dict[str, datetime]] = {}
 
 
@@ -75,6 +76,7 @@ def on_config(config):
         "date": max((item["date"] for item in notes), default=""),
         "random_pages": notes,
         "pages": notes,
+        "activity": _git_activity(project_dir, docs_dir, notes),
     }
 
     stats_output = docs_dir / SITE_STATS_PATH
@@ -304,6 +306,82 @@ def _git_date_map(
             updates[path] = current_date
 
     return updates
+
+
+def _git_activity(
+    project_dir: Path, docs_dir: Path, notes: list[dict]
+) -> dict[str, int] | None:
+    """Count public note edits by Beijing date, or hide the chart without history."""
+    def git(*args: str) -> str:
+        return subprocess.check_output(
+            ["git", *args], cwd=project_dir, stderr=subprocess.DEVNULL,
+            encoding="utf-8", timeout=10,
+        )
+
+    try:
+        if git("rev-parse", "--is-shallow-repository").strip() != "false":
+            return None
+
+        prefix = docs_dir.relative_to(project_dir)
+        paths = {(prefix / note["src"]).as_posix() for note in notes}
+        pattern = (prefix / "**" / "*.md").as_posix()
+        history = git(
+            "log", "--no-merges", "--topo-order", "--relative", "-M25%",
+            "--diff-filter=AMDR", "--name-status", "-z", "--format=%x00%ct",
+            "--", f":(glob){pattern}",
+        )
+
+        activity = {}
+        # Git terminates paths with NUL. The extra NUL before each timestamp
+        # separates commits without quoting or splitting names containing spaces.
+        for commit in history.strip("\0").split("\0\0"):
+            if not commit or not paths:
+                break
+            timestamp, *fields = commit.split("\0")
+            count = _count_note_edits(fields, paths)
+            if count:
+                day = datetime.fromtimestamp(int(timestamp), BEIJING_TZ).date().isoformat()
+                activity[day] = activity.get(day, 0) + count
+        return activity
+    except (OSError, subprocess.SubprocessError, ValueError, OverflowError, StopIteration):
+        return None
+
+
+def _count_note_edits(fields: list[str], paths: set[str]) -> int:
+    """Count one commit, then rewind the tracked paths to their previous names."""
+    added, deleted, renamed = set(), set(), {}
+    count = 0
+    records = iter(fields)
+    for status in records:
+        status = status.lstrip("\n")
+        path = next(records)
+        if status == "D":
+            deleted.add(path)
+            continue
+        if status == "A":
+            added.add(path)
+        elif status.startswith("R"):
+            old, path = path, next(records)
+            renamed[path] = old
+        if path in paths and status != "R100":
+            count += 1
+
+    # A rewrite can hide a rename from Git. Only pair unique additions and
+    # deletions in the same folder whose titles differ by trailing punctuation.
+    if added and deleted:
+        candidates = {}
+        for path in added | deleted:
+            stem = path.removesuffix(".md").rstrip("!?！？。")
+            candidates.setdefault(stem, set()).add(path)
+        for group in candidates.values():
+            new, old = group & added, group & deleted
+            if len(new) == len(old) == 1:
+                renamed[new.pop()] = old.pop()
+
+    previous = {old for new, old in renamed.items() if new in paths}
+    paths.difference_update(added, renamed)
+    paths.update(previous)
+    return count
 
 
 def _mtime_updated_at(path: Path) -> datetime:

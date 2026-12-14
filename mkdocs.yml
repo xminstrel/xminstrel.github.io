@@ -56,7 +56,7 @@ nav:
 # 自定义样式和脚本
 extra_css:
   - assets/vendor/fonts/fonts.css
-  - stylesheets/extra.css?v=20261023-performance
+  - stylesheets/extra.css?v=20261214-activity
 #主题配置
 theme:
   name: material
@@ -124,7 +124,7 @@ markdown_extensions:
       emoji_generator: !!python/name:material.extensions.emoji.to_svg
 extra_javascript: # latex
   - javascripts/home.js?v=20261023-performance
-  - javascripts/recent-notes.js?v=20261023-performance
+  - javascripts/recent-notes.js?v=20261214-activity
   - javascripts/toc-fold.js?v=20260731
   - javascripts/katex.js?v=20261023-performance
   - javascripts/comments.js?v=20261023-performance

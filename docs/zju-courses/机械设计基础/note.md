@@ -216,3 +216,15 @@ $$
 ![](assets/note-16.png)
 
 ![](assets/note-17.png)
+
+![](assets/note-18.png)
+
+
+
+
+死点
+
+极位
+
+同一个位置的两种不同情况
+

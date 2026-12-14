@@ -4,8 +4,9 @@ document$.subscribe(() => {
   const container = document.querySelector("[data-recent-notes]");
   const statsContainer = document.querySelector("[data-site-stats]");
   const randomLink = document.querySelector("[data-random-note]");
+  const activity = document.querySelector("[data-home-activity]");
 
-  if (!container && !statsContainer && !randomLink) {
+  if (!container && !statsContainer && !randomLink && !activity) {
     return;
   }
 
@@ -40,6 +41,10 @@ document$.subscribe(() => {
           if (event.key === "Enter") chooseNote();
         });
       }
+
+      if (activity && stats.activity) {
+        renderNoteActivity(activity, stats.activity);
+      }
     })
     .catch(() => {
       if (statsContainer) {
@@ -50,6 +55,97 @@ document$.subscribe(() => {
       }
     });
 });
+
+function renderNoteActivity(panel, counts) {
+  const grid = panel.querySelector("[data-activity-grid]");
+  const scroller = grid.parentElement;
+  const tooltip = panel.querySelector("[data-activity-tooltip]");
+  const days = [];
+  const cells = document.createDocumentFragment();
+  // Use the Shanghai calendar date regardless of the visitor's time zone.
+  const date = new Date(Date.now() + 8 * 60 * 60 * 1000);
+  date.setUTCDate(date.getUTCDate() - 364);
+  const offset = (date.getUTCDay() + 6) % 7; // Monday first
+  let total = 0;
+  let activeDays = 0;
+
+  for (let i = 0; i < 365; i++) {
+    const key = date.toISOString().slice(0, 10);
+    const count = counts[key] || 0;
+    const week = Math.floor((i + offset) / 7);
+    const weekday = (i + offset) % 7;
+    total += count;
+    if (count) activeDays++;
+
+    // Label month boundaries without crowding a partial first month.
+    if (date.getUTCDate() === 1 || (i === 0 && date.getUTCDate() <= 15)) {
+      const month = document.createElement("span");
+      month.className = "home-activity__month";
+      month.style.gridColumn = `${Math.min(week + 1, 52)} / span 2`;
+      month.textContent = `${date.getUTCMonth() + 1}月`;
+      cells.append(month);
+    }
+
+    const day = document.createElement("button");
+    day.type = "button";
+    day.tabIndex = i === 364 ? 0 : -1;
+    day.dataset.date = key;
+    day.dataset.level = Math.min(4, count);
+    day.style.gridArea = `${weekday + 2} / ${week + 1}`;
+    day.setAttribute("aria-label", `${key} · ${count} 次更新`);
+    days.push(day);
+    cells.append(day);
+    date.setUTCDate(date.getUTCDate() + 1);
+  }
+
+  grid.replaceChildren(cells);
+  panel.querySelector("[data-activity-summary]").textContent =
+    `近一年更新 ${total} 次 · 活跃 ${activeDays} 天`;
+  panel.hidden = false;
+
+  // On small screens a cropped "10月" could otherwise read as "0月".
+  if ("IntersectionObserver" in window) {
+    const months = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        entry.target.style.visibility = entry.intersectionRatio >= 0.95 ? "visible" : "hidden";
+      }
+    }, { root: scroller, threshold: 0.95 });
+    grid.querySelectorAll(".home-activity__month").forEach((label) => months.observe(label));
+  }
+
+  function showDay(day) {
+    if (!day.dataset.date) return;
+    tooltip.textContent = day.getAttribute("aria-label");
+    tooltip.hidden = false;
+    const bounds = panel.getBoundingClientRect();
+    const cell = day.getBoundingClientRect();
+    const half = tooltip.offsetWidth / 2 + 6;
+    const x = cell.left + cell.width / 2 - bounds.left;
+    tooltip.style.left = `${Math.max(half, Math.min(bounds.width - half, x))}px`;
+    tooltip.style.top = `${cell.top - bounds.top}px`;
+  }
+
+  const hideDay = () => { tooltip.hidden = true; };
+  grid.onpointerover = grid.onclick = (event) => showDay(event.target);
+  grid.onpointerout = (event) => {
+    if (event.pointerType !== "touch") hideDay();
+  };
+  grid.addEventListener("focusin", (event) => showDay(event.target));
+  grid.addEventListener("focusout", hideDay);
+  scroller.onscroll = hideDay;
+  grid.onkeydown = (event) => {
+    if (event.key === "Escape") hideDay();
+    const step = { ArrowLeft: -7, ArrowRight: 7, ArrowUp: -1, ArrowDown: 1 }[event.key];
+    if (!step) return;
+    event.preventDefault();
+    const next = days[days.indexOf(event.target) + step];
+    if (next) {
+      grid.querySelector('[tabindex="0"]').tabIndex = -1;
+      next.tabIndex = 0;
+      next.focus();
+    }
+  };
+}
 
 function resolveDataPath(path) {
   return resolveSiteUrl(path);
