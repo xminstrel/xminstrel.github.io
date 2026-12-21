@@ -224,3 +224,46 @@
 
 
 ![](assets/note-34.png)
+
+
+
+## 12.17
+微信公众号出考题
+
+早上更道德还是晚上更道德
+
+
+自尊
+
+![](assets/note-35.png)
+
+
+![](assets/note-36.png)
+
+![](assets/note-37.png)
+
+
+
+自传体记忆
+
+记住的东西塑造了自我
+
+
+
+![](assets/note-38.png)
+
+![](assets/note-39.png)
+
+
+选择太多会降低对生活的控制感
+
+![](assets/note-40.png)
+
+![](assets/note-41.png)
+
+![](assets/note-42.png)
+
+![](assets/note-43.png)
+
+![](assets/note-44.png)
+

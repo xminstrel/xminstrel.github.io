@@ -3303,14 +3303,14 @@
     ]
   },
   "docs/others/知识库/food/杭州美食.md": {
-    "scroll": 39.835900569764725,
+    "scroll": 44.69424189814815,
     "cursor": {
       "from": {
-        "line": 38,
+        "line": 50,
         "ch": 0
       },
       "to": {
-        "line": 38,
+        "line": 50,
         "ch": 0
       }
     },
@@ -4626,20 +4626,24 @@
     "expandedKeys": []
   },
   "docs/zju-courses/机械制造基础/note.md": {
-    "scroll": 598.6121417189621,
+    "scroll": 235.3085436033643,
     "cursor": {
       "from": {
-        "line": 605,
-        "ch": 13
+        "line": 117,
+        "ch": 0
       },
       "to": {
-        "line": 605,
-        "ch": 13
+        "line": 117,
+        "ch": 0
       }
     },
     "expandedKeys": [
       "item-1-0",
-      "item-2-25"
+      "item-2-25",
+      "item-2-23",
+      "item-2-6",
+      "item-2-2",
+      "item-2-13"
     ]
   },
   "docs/zju-courses/化妆品工艺学/化妆品工艺学.md": {
@@ -4752,15 +4756,15 @@
     "expandedKeys": []
   },
   "docs/zju-courses/社会心理学/note.md": {
-    "scroll": 222.40036651234567,
+    "scroll": 240.79257342533617,
     "cursor": {
       "from": {
-        "line": 225,
-        "ch": 23
+        "line": 269,
+        "ch": 0
       },
       "to": {
-        "line": 225,
-        "ch": 23
+        "line": 269,
+        "ch": 0
       }
     },
     "expandedKeys": [
@@ -4785,14 +4789,14 @@
     "expandedKeys": []
   },
   "docs/zju-courses/机械设计基础/note.md": {
-    "scroll": 217.89147769748317,
+    "scroll": 229.18294270833334,
     "cursor": {
       "from": {
-        "line": 230,
+        "line": 243,
         "ch": 0
       },
       "to": {
-        "line": 230,
+        "line": 243,
         "ch": 0
       }
     },
@@ -5917,5 +5921,38 @@
       }
     },
     "expandedKeys": []
+  },
+  "docs/zju-courses/社会心理学/复习笔记.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 11,
+        "ch": 0
+      },
+      "to": {
+        "line": 11,
+        "ch": 0
+      }
+    },
+    "expandedKeys": [
+      "item-1-0",
+      "item-2-1"
+    ]
+  },
+  "docs/zju-courses/生物传感器与测试技术/note.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 3,
+        "ch": 13
+      },
+      "to": {
+        "line": 3,
+        "ch": 13
+      }
+    },
+    "expandedKeys": [
+      "item-2-1"
+    ]
   }
 }

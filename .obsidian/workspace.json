@@ -4,39 +4,65 @@
     "type": "split",
     "children": [
       {
-        "id": "36c5753dab8b85c7",
+        "id": "0479f1100ddeddb7",
         "type": "tabs",
         "children": [
           {
-            "id": "0e0d4459acd01865",
+            "id": "a91640ecde429e23",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "docs/zju-courses/生物传感器与测试技术/ppt/[5]固定化技术.pdf",
-                "page": 10,
-                "left": -23,
-                "top": 41,
-                "zoom": 0.67734375
+                "file": "docs/zju-courses/社会心理学/复习笔记.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "[5]固定化技术"
+              "icon": "lucide-file",
+              "title": "复习笔记"
             }
           },
           {
-            "id": "516945049d5d597f",
+            "id": "ef2b27d96c26e8a1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "docs/zju-courses/生物传感器与测试技术/note.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "note"
+            }
+          },
+          {
+            "id": "a0112f7c49df7392",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "docs/zju-courses/社会心理学/note.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "note"
+            }
+          },
+          {
+            "id": "1e056ef80b16a96b",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
-                "file": "docs/zju-courses/生物传感器与测试技术/ppt/[6]实验基本步骤-NEW.pdf",
-                "page": 29,
+                "file": "docs/zju-courses/社会心理学/ppt/第七章 社会认知.pdf",
+                "page": 6,
                 "left": -23,
-                "top": 275,
-                "zoom": 0.67734375
+                "top": 433,
+                "zoom": 0.6791666666666667
               },
               "icon": "lucide-file-text",
-              "title": "[6]实验基本步骤-NEW"
+              "title": "第七章 社会认知"
             }
           }
         ],
@@ -99,7 +125,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "a33e15a0d0342cde",
@@ -240,7 +267,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 218.96484375
+    "width": 218.96484375,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -259,34 +287,37 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "516945049d5d597f",
+  "active": "ef2b27d96c26e8a1",
   "lastOpenFiles": [
-    "tests/test_activity.py",
+    "docs/zju-courses/生物传感器与测试技术/assets/note-2.png",
+    "docs/zju-courses/社会心理学/note.md",
+    "docs/zju-courses/社会心理学/ppt/第七章 社会认知.pdf",
+    "docs/zju-courses/生物传感器与测试技术/note.md",
+    "docs/zju-courses/社会心理学/复习笔记.md",
+    "docs/zju-courses/机械制造基础/ppt/7互换性原理.pdf",
+    "docs/zju-courses/机械制造基础/ppt/6 机械工程材料选择.pdf",
+    "docs/zju-courses/机械设计基础/ppt/轴和轴毂联接.pdf",
+    "docs/zju-courses/机械设计基础/note.md",
+    "docs/others/知识库/food/杭州美食.md",
+    "docs/others/知识库/food/assets/3580493d796061b4c760c18c513ebfbb.jpg",
+    "docs/zju-courses/社会心理学/ppt/第八章 社会知觉2026.pdf",
+    "docs/zju-courses/社会心理学/assets/note-44.png",
+    "docs/zju-courses/社会心理学/assets/note-43.png",
+    "docs/zju-courses/社会心理学/assets/note-42.png",
+    "docs/zju-courses/社会心理学/assets/note-41.png",
+    "docs/zju-courses/社会心理学/assets/note-40.png",
+    "docs/zju-courses/社会心理学/assets/note-39.png",
+    "docs/zju-courses/社会心理学/assets/note-38.png",
+    "docs/zju-courses/社会心理学/assets/note-37.png",
+    "docs/zju-courses/社会心理学/assets/note-36.png",
     "docs/zju-courses/生物传感器与测试技术/ppt/[5]固定化技术.pdf",
-    "docs/zju-courses/机械制造基础/ppt/第9章 机械加工工艺的基本知识-16：9(4).pdf",
-    "docs/zju-courses/生物传感器与测试技术/ppt/[4]生物传感器-概念-new.pdf",
-    "docs/zju-courses/生物传感器与测试技术/ppt/[3]常用传感器原理-NEW.pdf",
-    "docs/zju-courses/生物传感器与测试技术/ppt/[2]传感器概要-NEW.pdf",
-    "docs/zju-courses/生物传感器与测试技术/ppt/[1]课程和背景-NEW.pdf",
-    "docs/zju-courses/机械设计基础/ppt/平面连杆机构.pdf",
     "docs/zju-courses/生物传感器与测试技术/ppt/[6]实验基本步骤-NEW.pdf",
-    "docs/zju-courses/生物传感器与测试技术/ppt",
-    "docs/zju-courses/机械制造基础/ppt/机械制造基础-3-铁碳合金.pdf",
+    "docs/zju-courses/机械制造基础/ppt/第9章 机械加工工艺的基本知识-16：9(4).pdf",
+    "docs/zju-courses/机械制造基础/ppt/5 机械工程材料.pdf",
+    "docs/zju-courses/机械制造基础/ppt/4 热处理.pdf",
     "docs/zju-courses/机械制造基础/note.md",
     "docs/zju-courses/具身智能导论/note.md",
     "docs/zju-courses/习概/note.md",
-    "docs/zju-courses/机械设计基础/note.md",
-    "docs/zju-courses/机械设计基础/assets/note-18.png",
-    "docs/zju-courses/机械设计基础/assets/note-17.png",
-    "docs/zju-courses/机械设计基础/assets/note-16.png",
-    "docs/zju-courses/社会心理学/note.md",
-    "docs/zju-courses/社会心理学/assets/note-34.png",
-    "docs/zju-courses/社会心理学/assets/note-33.png",
-    "docs/zju-courses/社会心理学/assets/note-32.png",
-    "docs/zju-courses/社会心理学/assets/note-31.png",
-    "docs/zju-courses/社会心理学/assets/note-30.png",
-    "docs/zju-courses/社会心理学/assets/note-29.png",
-    "docs/zju-courses/社会心理学/assets/note-28.png",
     "docs/robotic/论文/note.md",
     "docs/others/课程回忆.md",
     "docs/others/不知道干啥请看这个.md",
@@ -296,7 +327,6 @@
     "docs/scholar/实验方案整理/实验方案整理(1).canvas",
     "docs/scholar/实验方案整理/三维重建参数.md",
     "docs/scholar/实验方案整理/波纹管驱动方式.md",
-    "docs/others/知识库/food/杭州美食.md",
     "docs/others/保研计划/随笔.md",
     "docs/others/保研计划/保研流程.md",
     "docs/others/保研计划/未命名.md",
@@ -306,8 +336,6 @@
     "docs/zju-courses/机械设计基础/题目整理.md",
     "docs/scholar/学习/双目视觉.md",
     "docs/scholar/2026-11-27.md",
-    "docs/scholar/实验记录/波纹管参数.md",
-    "docs/cs/动手学深度学习/基础知识.md",
     "docs/scholar/实验方案整理/实行方案.canvas",
     "docs/scholar/实行方案.canvas"
   ]

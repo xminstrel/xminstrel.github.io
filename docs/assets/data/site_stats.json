@@ -1,22 +1,46 @@
 {
-  "article_count": 28,
+  "article_count": 29,
   "section_count": 6,
-  "total_words": 56406,
-  "total_word_count": "5.6 万字",
-  "updated": "2026-12-11T00:35:15+00:00",
-  "date": "2026-12-11",
+  "total_words": 56725,
+  "total_word_count": "5.7 万字",
+  "updated": "2026-12-14T13:39:29+00:00",
+  "date": "2026-12-14",
   "random_pages": [
     {
       "src": "zju-courses/机械设计基础/note.md",
       "title": "note",
       "url": "zju-courses/机械设计基础/note/",
       "section": "ZJU-Courses",
-      "updated": "2026-12-11T00:35:15+00:00",
-      "date": "2026-12-11",
+      "updated": "2026-12-14T13:39:29+00:00",
+      "date": "2026-12-14",
       "created": "2026-09-20T14:28:50+00:00",
-      "words": 744,
-      "word_count": "744 字",
+      "words": 791,
+      "word_count": "791 字",
       "minutes": 2
+    },
+    {
+      "src": "zju-courses/生物传感器与测试技术/note.md",
+      "title": "note",
+      "url": "zju-courses/生物传感器与测试技术/note/",
+      "section": "ZJU-Courses",
+      "updated": "2026-12-14T13:39:29+00:00",
+      "date": "2026-12-14",
+      "created": "2026-12-14T13:39:29+00:00",
+      "words": 153,
+      "word_count": "153 字",
+      "minutes": 1
+    },
+    {
+      "src": "zju-courses/具身智能导论/note.md",
+      "title": "具身智能导论",
+      "url": "zju-courses/具身智能导论/note/",
+      "section": "ZJU-Courses",
+      "updated": "2026-12-14T13:39:29+00:00",
+      "date": "2026-12-14",
+      "created": "2026-11-13T12:14:57+00:00",
+      "words": 63,
+      "word_count": "63 字",
+      "minutes": 1
     },
     {
       "src": "zju-courses/机械制造基础/note.md",
@@ -38,21 +62,9 @@
       "updated": "2026-12-11T00:35:15+00:00",
       "date": "2026-12-11",
       "created": "2026-09-17T10:49:17+00:00",
-      "words": 419,
-      "word_count": "419 字",
+      "words": 472,
+      "word_count": "472 字",
       "minutes": 2
-    },
-    {
-      "src": "zju-courses/具身智能导论/note.md",
-      "title": "具身智能导论",
-      "url": "zju-courses/具身智能导论/note/",
-      "section": "ZJU-Courses",
-      "updated": "2026-12-05T02:18:55+00:00",
-      "date": "2026-12-05",
-      "created": "2026-11-13T12:14:57+00:00",
-      "words": 63,
-      "word_count": "63 字",
-      "minutes": 1
     },
     {
       "src": "others/知识库/food/杭州美食.md",
@@ -62,8 +74,8 @@
       "updated": "2026-12-05T02:18:55+00:00",
       "date": "2026-12-05",
       "created": "2026-05-28T12:27:20+00:00",
-      "words": 684,
-      "word_count": "684 字",
+      "words": 750,
+      "word_count": "750 字",
       "minutes": 2
     },
     {
@@ -349,12 +361,36 @@
       "title": "note",
       "url": "zju-courses/机械设计基础/note/",
       "section": "ZJU-Courses",
-      "updated": "2026-12-11T00:35:15+00:00",
-      "date": "2026-12-11",
+      "updated": "2026-12-14T13:39:29+00:00",
+      "date": "2026-12-14",
       "created": "2026-09-20T14:28:50+00:00",
-      "words": 744,
-      "word_count": "744 字",
+      "words": 791,
+      "word_count": "791 字",
       "minutes": 2
+    },
+    {
+      "src": "zju-courses/生物传感器与测试技术/note.md",
+      "title": "note",
+      "url": "zju-courses/生物传感器与测试技术/note/",
+      "section": "ZJU-Courses",
+      "updated": "2026-12-14T13:39:29+00:00",
+      "date": "2026-12-14",
+      "created": "2026-12-14T13:39:29+00:00",
+      "words": 153,
+      "word_count": "153 字",
+      "minutes": 1
+    },
+    {
+      "src": "zju-courses/具身智能导论/note.md",
+      "title": "具身智能导论",
+      "url": "zju-courses/具身智能导论/note/",
+      "section": "ZJU-Courses",
+      "updated": "2026-12-14T13:39:29+00:00",
+      "date": "2026-12-14",
+      "created": "2026-11-13T12:14:57+00:00",
+      "words": 63,
+      "word_count": "63 字",
+      "minutes": 1
     },
     {
       "src": "zju-courses/机械制造基础/note.md",
@@ -376,21 +412,9 @@
       "updated": "2026-12-11T00:35:15+00:00",
       "date": "2026-12-11",
       "created": "2026-09-17T10:49:17+00:00",
-      "words": 419,
-      "word_count": "419 字",
+      "words": 472,
+      "word_count": "472 字",
       "minutes": 2
-    },
-    {
-      "src": "zju-courses/具身智能导论/note.md",
-      "title": "具身智能导论",
-      "url": "zju-courses/具身智能导论/note/",
-      "section": "ZJU-Courses",
-      "updated": "2026-12-05T02:18:55+00:00",
-      "date": "2026-12-05",
-      "created": "2026-11-13T12:14:57+00:00",
-      "words": 63,
-      "word_count": "63 字",
-      "minutes": 1
     },
     {
       "src": "others/知识库/food/杭州美食.md",
@@ -400,8 +424,8 @@
       "updated": "2026-12-05T02:18:55+00:00",
       "date": "2026-12-05",
       "created": "2026-05-28T12:27:20+00:00",
-      "words": 684,
-      "word_count": "684 字",
+      "words": 750,
+      "word_count": "750 字",
       "minutes": 2
     },
     {
@@ -682,12 +706,13 @@
     }
   ],
   "activity": {
+    "2026-12-14": 2,
     "2026-12-11": 3,
     "2026-12-05": 4,
     "2026-12-01": 3,
-    "2026-11-27": 4,
+    "2026-11-27": 5,
     "2026-11-22": 1,
-    "2026-11-21": 4,
+    "2026-11-21": 5,
     "2026-11-14": 3,
     "2026-11-13": 3,
     "2026-11-11": 3,
