@@ -1589,14 +1589,14 @@
     ]
   },
   "docs/others/moments/moments.md": {
-    "scroll": 58.45850502421745,
+    "scroll": 42.46440443635698,
     "cursor": {
       "from": {
-        "line": 60,
+        "line": 42,
         "ch": 0
       },
       "to": {
-        "line": 60,
+        "line": 42,
         "ch": 0
       }
     },
@@ -4756,7 +4756,7 @@
     "expandedKeys": []
   },
   "docs/zju-courses/社会心理学/note.md": {
-    "scroll": 242.81537422839506,
+    "scroll": 230.1572265625,
     "cursor": {
       "from": {
         "line": 269,
@@ -5940,19 +5940,24 @@
     ]
   },
   "docs/zju-courses/生物传感器与测试技术/note.md": {
-    "scroll": 66.92220052083333,
+    "scroll": 32.356119791666664,
     "cursor": {
       "from": {
-        "line": 108,
-        "ch": 13
+        "line": 55,
+        "ch": 0
       },
       "to": {
-        "line": 108,
-        "ch": 13
+        "line": 55,
+        "ch": 0
       }
     },
     "expandedKeys": [
-      "item-2-1"
+      "item-2-7",
+      "item-1-0",
+      "item-2-8",
+      "item-1-7",
+      "item-1-2",
+      "item-2-3"
     ]
   }
 }
