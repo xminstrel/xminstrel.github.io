@@ -4,8 +4,47 @@
     "type": "split",
     "children": [
       {
+        "id": "13b2139faeef160c",
+        "type": "tabs",
+        "dimension": 56.87237026647966,
+        "children": [
+          {
+            "id": "1e056ef80b16a96b",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "docs/zju-courses/社会心理学/ppt/第七章 社会认知.pdf",
+                "page": 47,
+                "left": -76,
+                "top": 295,
+                "zoom": 0.7
+              },
+              "icon": "lucide-file-text",
+              "title": "第七章 社会认知"
+            }
+          },
+          {
+            "id": "c276c6de6550aa90",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "docs/others/moments/moments.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "moments"
+            }
+          }
+        ],
+        "currentTab": 1
+      },
+      {
         "id": "0479f1100ddeddb7",
         "type": "tabs",
+        "dimension": 43.12762973352034,
         "children": [
           {
             "id": "a91640ecde429e23",
@@ -25,14 +64,16 @@
             "id": "ef2b27d96c26e8a1",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "docs/zju-courses/生物传感器与测试技术/note.md",
-                "mode": "source",
-                "source": false
+                "file": "docs/zju-courses/机械制造基础/ppt/7互换性原理.pdf",
+                "page": 1,
+                "left": -55,
+                "top": 543,
+                "zoom": 0.275
               },
-              "icon": "lucide-file",
-              "title": "note"
+              "icon": "lucide-file-text",
+              "title": "7互换性原理"
             }
           },
           {
@@ -48,25 +89,8 @@
               "icon": "lucide-file",
               "title": "note"
             }
-          },
-          {
-            "id": "1e056ef80b16a96b",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "docs/zju-courses/社会心理学/ppt/第七章 社会认知.pdf",
-                "page": 6,
-                "left": -23,
-                "top": 433,
-                "zoom": 0.6791666666666667
-              },
-              "icon": "lucide-file-text",
-              "title": "第七章 社会认知"
-            }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -125,8 +149,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "right": {
     "id": "a33e15a0d0342cde",
@@ -287,8 +310,17 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "ef2b27d96c26e8a1",
+  "active": "c276c6de6550aa90",
   "lastOpenFiles": [
+    "docs/others/moments/assets/90d1c687f704cacdb3c65f6a5252827e.jpg",
+    "docs/others/moments/assets/0af174e31971053696dce736b1e8f1cb.jpg",
+    "docs/zju-courses/社会心理学/ppt/第七章 社会认知.pdf",
+    "docs/zju-courses/社会心理学/复习笔记.md",
+    "docs/zju-courses/社会心理学/assets/复习笔记.png",
+    "docs/zju-courses/社会心理学/note.md",
+    "docs/zju-courses/机械设计基础/ppt/机械设计基础总论.pdf",
+    "docs/zju-courses/机械制造基础/ppt/7互换性原理.pdf",
+    "docs/zju-courses/生物传感器与测试技术/note.md",
     "docs/zju-courses/生物传感器与测试技术/assets/note-11.png",
     "docs/zju-courses/生物传感器与测试技术/assets/note-10.png",
     "docs/zju-courses/生物传感器与测试技术/assets/note-9.png",
@@ -297,24 +329,15 @@
     "docs/zju-courses/生物传感器与测试技术/assets/note-6.png",
     "docs/zju-courses/生物传感器与测试技术/assets/note-5.png",
     "docs/zju-courses/生物传感器与测试技术/assets/note-4.png",
-    "docs/zju-courses/生物传感器与测试技术/assets/note-3.png",
-    "docs/zju-courses/生物传感器与测试技术/assets/note-2.png",
-    "docs/zju-courses/社会心理学/note.md",
-    "docs/zju-courses/社会心理学/ppt/第七章 社会认知.pdf",
-    "docs/zju-courses/生物传感器与测试技术/note.md",
-    "docs/zju-courses/社会心理学/复习笔记.md",
-    "docs/zju-courses/机械制造基础/ppt/7互换性原理.pdf",
     "docs/zju-courses/机械制造基础/ppt/6 机械工程材料选择.pdf",
     "docs/zju-courses/机械设计基础/ppt/轴和轴毂联接.pdf",
     "docs/zju-courses/机械设计基础/note.md",
     "docs/others/知识库/food/杭州美食.md",
-    "docs/others/知识库/food/assets/3580493d796061b4c760c18c513ebfbb.jpg",
     "docs/zju-courses/社会心理学/ppt/第八章 社会知觉2026.pdf",
     "docs/zju-courses/生物传感器与测试技术/ppt/[5]固定化技术.pdf",
     "docs/zju-courses/生物传感器与测试技术/ppt/[6]实验基本步骤-NEW.pdf",
     "docs/zju-courses/机械制造基础/ppt/第9章 机械加工工艺的基本知识-16：9(4).pdf",
     "docs/zju-courses/机械制造基础/ppt/5 机械工程材料.pdf",
-    "docs/zju-courses/机械制造基础/ppt/4 热处理.pdf",
     "docs/zju-courses/机械制造基础/note.md",
     "docs/zju-courses/具身智能导论/note.md",
     "docs/zju-courses/习概/note.md",
