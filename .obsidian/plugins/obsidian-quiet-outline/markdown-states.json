@@ -4756,22 +4756,23 @@
     "expandedKeys": []
   },
   "docs/zju-courses/社会心理学/note.md": {
-    "scroll": 230.1572265625,
+    "scroll": 0,
     "cursor": {
       "from": {
-        "line": 269,
-        "ch": 0
+        "line": 282,
+        "ch": 3
       },
       "to": {
-        "line": 269,
-        "ch": 0
+        "line": 282,
+        "ch": 3
       }
     },
     "expandedKeys": [
       "item-1-0",
       "item-2-5",
       "item-2-2",
-      "item-2-8"
+      "item-2-8",
+      "item-2-12"
     ]
   },
   "docs/zju-courses/机械设计基础/未命名.md": {
@@ -5923,15 +5924,15 @@
     "expandedKeys": []
   },
   "docs/zju-courses/社会心理学/复习笔记.md": {
-    "scroll": 97.125,
+    "scroll": 135.16570479664617,
     "cursor": {
       "from": {
-        "line": 106,
-        "ch": 0
+        "line": 141,
+        "ch": 10
       },
       "to": {
-        "line": 106,
-        "ch": 0
+        "line": 141,
+        "ch": 10
       }
     },
     "expandedKeys": [
@@ -5940,24 +5941,24 @@
     ]
   },
   "docs/zju-courses/生物传感器与测试技术/note.md": {
-    "scroll": 32.356119791666664,
+    "scroll": 172.83701934191262,
     "cursor": {
       "from": {
-        "line": 55,
-        "ch": 0
+        "line": 210,
+        "ch": 23
       },
       "to": {
-        "line": 55,
-        "ch": 0
+        "line": 210,
+        "ch": 23
       }
     },
     "expandedKeys": [
-      "item-2-7",
+      "item-2-12",
       "item-1-0",
-      "item-2-8",
+      "item-2-13",
+      "item-1-12",
       "item-1-7",
-      "item-1-2",
-      "item-2-3"
+      "item-2-8"
     ]
   }
 }

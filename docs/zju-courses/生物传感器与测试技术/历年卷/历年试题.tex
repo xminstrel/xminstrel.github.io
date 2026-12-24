@@ -1,0 +1,186 @@
+% 使用 XeLaTeX 编译。每份试卷按四页双面打印设计。
+\documentclass[UTF8,12pt,a4paper,fontset=fandol]{ctexart}
+\usepackage[margin=21mm,top=23mm,bottom=22mm,headheight=17pt,headsep=6mm]{geometry}
+\usepackage{fancyhdr,tikz,amsmath}
+\usepackage[unicode,hidelinks]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\newcommand{\term}{}
+\fancyhead[L]{\small 生物传感器与测试技术}
+\fancyhead[R]{\small\term}
+\fancyfoot[C]{\small 第 \thepage\ 页}
+\setlength{\parindent}{0pt}
+\linespread{1.15}
+\newcommand{\paper}[2]{\clearpage\renewcommand{\term}{#1}\pdfbookmark[0]{#1}{#2}%
+{\centering\heiti\zihao{2}生物传感器与测试技术\par
+\vspace{1mm}\zihao{4}#1\par}\vspace{4mm}
+姓名\enspace\underline{\hspace{31mm}}\hfill 学号\enspace\underline{\hspace{40mm}}\hfill 日期\enspace\underline{\hspace{29mm}}\par}
+\newcommand{\sect}[2]{\par\addvspace{5mm}{\heiti\large #1}\hfill{\small\color{black!68}#2}\par\nobreak\vspace{2mm}}
+\newcommand{\note}[1]{{\small\color{black!66}〔#1〕}}
+\newcommand{\q}[2]{\par\hangindent=2em\makebox[2em][l]{\textbf{#1.}}#2\par}
+\newcommand{\judge}[2]{\q{#1}{\makebox[3.6em][l]{（\hspace{1em}）}#2}\vspace{3mm}}
+\newcommand{\opts}[4]{\hspace*{2em}\begingroup\small
+\makebox[.237\linewidth][l]{A.\ #1}\makebox[.237\linewidth][l]{B.\ #2}\makebox[.237\linewidth][l]{C.\ #3}D.\ #4\par\endgroup\vspace{3mm}}
+\newcommand{\spacefor}[1][1]{\par\vskip 0pt plus #1fill\relax}
+\newcommand{\nextpage}{\vspace*{1mm}\newpage\sect{三、简答题（续）}{}}
+\newcommand{\blank}{（\hspace{1.2em}）}
+% 默认编译三套试卷。将下方 0 改为 1、2、3 可单独编译，4 为补充练习。
+\providecommand{\edition}{0}
+\begin{document}
+\ifnum\edition<2
+\paper{2022—2023 学年秋冬学期回忆卷}{a}
+\sect{一、单项选择题}{原卷 5 题，回忆 2 题，选项缺失}
+\q{1}{检测钙离子应使用哪种膜电极？}
+\vspace{10mm}
+\q{2}{DNA 在红外区的吸收峰波长是多少？\note{“红外区”为回忆稿原文，存疑}}
+\vspace{10mm}
+\sect{二、判断题}{原卷 10 题，回忆 2 题}
+\judge{1}{SPR 检测需要进行标记。}
+\judge{2}{电容传感器的灵敏度与极板间距的平方成正比，极板间距越大，灵敏度越高。}
+\sect{三、简答题}{共 8 题}
+\q{1}{简述灵敏度和回程误差的概念。}
+\spacefor
+\nextpage
+\q{2}{使用漫反射红外传感器对包装袋进行计数。}
+\quad（1）该传感器由哪些元件组成？
+\spacefor
+\quad（2）若该传感器为 NPN 型，采用 $12\,\mathrm{V}$ 供电，如何将检测信号输入采用 $5\,\mathrm{V}$ 供电的微处理器（如 51 单片机或 Arduino）？
+\spacefor[2]
+\quad（3）该传感器为什么容易受到太阳光干扰？有哪些解决方案？
+\spacefor
+\q{3}{简述 Sanger 测序的原理。}
+\spacefor[2]
+\nextpage
+\q{4}{什么是 DNA 熔点？列举一种测定 DNA 熔点的方法，并说明其原理。}
+\spacefor
+\q{5}{双电极体系和三电极体系分别由哪些电极组成？各电极的作用是什么？}
+\spacefor
+\q{6}{什么是生物传感器？生物识别分子和换能器分别有哪些种类？}
+\spacefor
+\nextpage
+\q{7}{简述压电效应、逆压电效应以及石英晶体微天平的工作原理。}
+\spacefor
+\q{8}{有哪些现代生物检测技术？它们如何应用？}
+\spacefor
+\vspace*{1mm}
+\fi
+\ifnum\edition=0 \else\ifnum\edition=2 \else\def\skipsecond{}\fi\fi
+\ifdefined\skipsecond\else
+\paper{2024—2025 学年回忆卷}{b}
+\sect{一、单项选择题}{共 5 题}
+\q{1}{食品安全问题不包括下列哪一项？\blank}
+\opts{微生物污染}{配料不足}{化学性危害}{生物毒素}
+\q{2}{合成 RNA 所需的碱基不包括下列哪一种？\blank}
+\opts{胞嘧啶}{胸腺嘧啶}{腺嘌呤}{尿嘧啶}
+\q{3}{生物敏感分子的固定方式不包括下列哪一项？\blank}
+\opts{共价键法}{吸附法}{微健合法}{夹心法}
+\q{4}{下列电化学分析方法中，适于测量溶液中重金属的是哪一种？\blank}
+\opts{循环伏安法}{计时安培法}{溶出伏安法}{线性扫描伏安法}
+\q{5}{下列哪一公式描述了石英晶体微天平的工作原理？\blank}
+\opts{能斯特方程}{麦克斯韦方程}{Sauerbrey 公式}{\note{选项缺失}}
+\sect{二、判断题}{共 10 题}
+\judge{1}{DNA 变性是指 DNA 双链分解为单链。}
+\judge{2}{碱基链的合成方向是从 $3'$ 端向 $5'$ 端。}
+\judge{3}{$100\,\mathrm{ppb}$ 指 $100\,\mathrm{mg/kg}$。}
+\judge{4}{不可能测出单个电极的绝对电位。}
+\judge{5}{酶传感器具有高度专一性、催化效率高、稳定性高、不易变性等优点。}
+\judge{6}{表面等离子体共振传感器（SPR）包括光源、玻璃薄膜、光波导耦合器件和光学检测器四个部分。}
+\judge{7}{光纤纤芯的折射率比包层小。}
+\judge{8}{电位型电极常用于检测 $\mathrm{Fe}^{3+}$ 等高价金属离子。}
+\judge{9}{可以用尿嘧啶和尿嘧啶 DNA 糖基化酶防止核酸扩增子污染。}
+\judge{10}{电容式接近传感器的灵敏度 $K$ 与极板间距的平方成反比，极距越小，$K$ 越大。}
+\newpage
+\sect{三、简答题}{共 8 题}
+\q{1}{固定敏感元件的方法有哪些？抗体和细菌分别适合用什么方法固定？}
+\spacefor
+\q{2}{什么是电位传感器？说明其电极组成，并指出离子选择性电极的各组成部分。\note{原题配图缺失}}
+\spacefor
+\q{3}{什么是全反射？光纤由哪些部分组成？光如何在光纤中传输？}
+\spacefor
+\nextpage
+\q{4}{什么是压电效应和逆压电效应？简述石英晶体微天平的工作原理。设计一种石英晶体微天平生物传感器，说明所用的识别分子和应用场景。}
+\spacefor[4]
+\q{5}{以 Cas12a 为例，说明 CRISPR 检测扩增产物的原理，可画图说明。}
+\spacefor[3]
+\q{6}{简述 Sanger 法测序的原理，可画图说明。}
+\spacefor[3]
+\nextpage
+\q{7}{如图所示，齿轮的齿数为 $z$，频率计的读数为 $f$（Hz）。说明该装置的测速原理，并求齿轮的转速 $n$（r/min）。\note{示意图据课程讲义重绘}}
+\begin{center}
+\begin{tikzpicture}[thick,font=\small]
+\draw[fill=black!9] (0:1.4) \foreach \a in {0,30,...,330}{
+ --(\a+6:1.4)--(\a+8:1.14)--(\a+22:1.14)--(\a+24:1.4)--(\a+30:1.4)}--cycle;
+\draw[fill=white] (0,0) circle (.85);
+\draw (0,0) circle (.22);
+\draw[->] (150:.58) arc(150:25:.58);
+\node at (0,-1.85){1　齿轮};
+\draw[very thick] (1.53,-.38)--(1.53,.38);
+\draw (1.53,0)--(2,0) (2,-.27) rectangle (3.6,.27) (3.6,0)--(5,0);
+\draw (5,-.6) rectangle (7,.6) (5.3,-.25) rectangle (6.7,.25);
+\node at (6,0){$f$};
+\draw (1.55,.4)--(2,1) node[above]{2　探头};
+\node at (2.9,-.8){3　本体};
+\node at (6,-1.05){4　频率计};
+\end{tikzpicture}
+\end{center}
+\spacefor
+\q{8}{用光电开关对桶进行计数。若 NPN 型光电开关采用 $12\,\mathrm{V}$ 供电，如何将其输出信号接入 $5\,\mathrm{V}$ 供电的单片机？\note{根据回忆稿中的习题描述整理，原题不全}}
+\spacefor
+\vspace*{1mm}
+\fi
+\ifnum\edition=0 \else\ifnum\edition=3 \else\def\skipthird{}\fi\fi
+\ifdefined\skipthird\else
+\paper{2025—2026 学年回忆卷}{c}
+\sect{一、选择题}{共 5 题，第 3 至 5 题选项缺失}
+\q{1}{农药检测属于哪类食品安全问题？\blank}
+\opts{微生物}{化学}{生物毒素}{食品掺假}
+\q{2}{感应电流的本质是什么？\blank}
+\opts{电感应}{电磁转换}{电流转移}{电涡流}
+\q{3}{DNA 不含哪种碱基？\ \underline{\hspace{42mm}}}
+\vspace{5mm}
+\q{4}{在三电极体系中，哪种电极提供稳定的参考电位？\ \underline{\hspace{36mm}}}
+\vspace{5mm}
+\q{5}{发生表面等离子体共振（SPR）的关键条件是什么？}
+\vspace{12mm}
+\sect{二、判断题}{共 10 题，第 8、9 题仅保留回忆关键词}
+\judge{1}{在 PCR 中，起始模板浓度相差 10 倍时，$C_{\mathrm{t}}$ 值相差 3.3。}
+\judge{2}{凝胶电泳时，DNA 带负电，向正极移动。}
+\judge{3}{Sanger 测序使用双脱氧核苷三磷酸（ddNTP）。}
+\judge{4}{单个电极的绝对电位可以通过实验测得。}
+\judge{5}{电容电流是伏安分析的理想响应信号。}
+\judge{6}{光纤包层的折射率大于纤芯的折射率。}
+\judge{7}{$150\,\mathrm{ppb}=150\,\mathrm{mg/kg}$。}
+\q{8}{\note{题干不全}分子间作用／杂合生物传感器。}
+\vspace{3mm}
+\q{9}{\note{题干不全}外光电效应及对应的光敏元件。}
+\vspace{3mm}
+\judge{10}{只有免疫反应性、没有免疫原性的物质为半抗原。}
+\newpage
+\sect{三、简答题}{共 8 题}
+\q{1}{从凝胶电泳、嵌入式荧光染色和 TaqMan 探针法中任选两种，简述其原理。}
+\spacefor[3]
+\q{2}{简述尿嘧啶–N–糖基化酶（UNG）防止 PCR 扩增污染的原理。}
+\spacefor[2]
+\q{3}{分别说明三代电化学葡萄糖传感器的原理及优缺点，并设计一种能在低电位下工作且能隔绝氧气干扰的葡萄糖检测体系。}
+\spacefor[4]
+\nextpage
+\q{4}{表面等离子体共振（SPR）传感器由哪四大部分组成？简述其工作原理和检测过程。}
+\spacefor[4]
+\q{5}{根据公式 $\displaystyle n=\frac{60F}{Z}$，解释该传感器的工作原理。}
+\spacefor[3]
+\q{6}{简述生物传感器的工作原理，并完成翻译。\note{回忆稿未收录待译原文}}
+\spacefor[3]
+\nextpage
+\q{7}{简述 ELISA 的原理，并说明两种抗体各自的特点。针对同一目标的抗体能否通用？}
+\spacefor[2]
+\q{8}{设计一套利用发光细菌检测废水中危害因子的系统，要求在上位机上显示检测结果。说明如何采集信号、如何选择换能器，并给出系统设计方案。}
+\spacefor[3]
+\vspace*{1mm}
+\fi
+\ifnum\edition=4
+\clearpage
+\renewcommand{\term}{课后例题}
+\pdfbookmark[0]{课后例题}{d}
+\sect{补充练习\quad ADC 选型}{课后例题}
+\q{1}{某温度传感器的温度范围为 $0$ 至 $100\,^{\circ}\mathrm{C}$，对应输出电压为 $0$ 至 $5\,\mathrm{V}$。若系统需要分辨 $0.1\,^{\circ}\mathrm{C}$ 的温度变化，至少应选用多少位的 A/D 转换器？此时对应的最小分辨电压是多少？}
+\fi
+\end{document}

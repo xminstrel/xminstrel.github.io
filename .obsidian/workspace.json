@@ -6,23 +6,8 @@
       {
         "id": "271d63e473fe7630",
         "type": "tabs",
+        "dimension": 60.97763048881525,
         "children": [
-          {
-            "id": "a91640ecde429e23",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "docs/zju-courses/生物传感器与测试技术/ppt/光学生物传感器.pdf",
-                "page": 1,
-                "left": -34,
-                "top": 543,
-                "zoom": 0.4406250000000001
-              },
-              "icon": "lucide-file-text",
-              "title": "光学生物传感器"
-            }
-          },
           {
             "id": "2d20b46dc62dc173",
             "type": "leaf",
@@ -30,36 +15,55 @@
               "type": "pdf",
               "state": {
                 "file": "docs/zju-courses/生物传感器与测试技术/ppt/电化学生物传感器.pdf",
-                "page": 4,
-                "left": -34,
-                "top": 504,
-                "zoom": 0.4406250000000001
+                "page": 15,
+                "left": -29,
+                "top": 387,
+                "zoom": 0.5437500000000001
+              },
+              "icon": "lucide-file-text",
+              "title": "电化学生物传感器"
+            }
+          },
+          {
+            "id": "8e7297d5c54f9bd5",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "docs/zju-courses/社会心理学/ppt/第八章 社会知觉2026.pdf",
+                "page": 1,
+                "left": -22,
+                "top": 544,
+                "zoom": 0.725
+              },
+              "icon": "lucide-file-text",
+              "title": "第八章 社会知觉2026"
+            }
+          },
+          {
+            "id": "54ac4ffc2a91d5b1",
+            "type": "leaf",
+            "state": {
+              "type": "pdf",
+              "state": {
+                "file": "docs/zju-courses/生物传感器与测试技术/ppt/电化学生物传感器.pdf",
+                "page": 31,
+                "left": -29,
+                "top": 67,
+                "zoom": 0.5437500000000001
               },
               "icon": "lucide-file-text",
               "title": "电化学生物传感器"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       },
       {
         "id": "0479f1100ddeddb7",
         "type": "tabs",
+        "dimension": 39.022369511184756,
         "children": [
-          {
-            "id": "a0112f7c49df7392",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "docs/zju-courses/社会心理学/note.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "note"
-            }
-          },
           {
             "id": "1a72f80fcfd9f082",
             "type": "leaf",
@@ -73,9 +77,37 @@
               "icon": "lucide-file",
               "title": "note"
             }
+          },
+          {
+            "id": "774e150b405769a2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "docs/zju-courses/社会心理学/复习笔记.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "复习笔记"
+            }
+          },
+          {
+            "id": "4b2f289aae7f56f7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "docs/zju-courses/社会心理学/note.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "note"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -295,34 +327,34 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "1a72f80fcfd9f082",
+  "active": "4b2f289aae7f56f7",
   "lastOpenFiles": [
-    "docs/zju-courses/生物传感器与测试技术/ppt/电化学生物传感器.pdf",
     "docs/zju-courses/生物传感器与测试技术/note.md",
-    "docs/zju-courses/社会心理学/note.md",
-    "docs/zju-courses/生物传感器与测试技术/ppt/光学生物传感器.pdf",
+    "docs/zju-courses/生物传感器与测试技术/assets/note-26.png",
+    "docs/zju-courses/生物传感器与测试技术/assets/note-25.png",
+    "docs/zju-courses/生物传感器与测试技术/ppt/电化学生物传感器.pdf",
+    "docs/zju-courses/生物传感器与测试技术/assets/note-24.png",
+    "docs/zju-courses/生物传感器与测试技术/assets/note-23.png",
+    "docs/zju-courses/生物传感器与测试技术/assets/note-22.png",
+    "docs/zju-courses/生物传感器与测试技术/assets/note-21.png",
+    "docs/zju-courses/生物传感器与测试技术/assets/note-20.png",
+    "docs/zju-courses/生物传感器与测试技术/assets/note-19.png",
+    "docs/zju-courses/生物传感器与测试技术/assets/note-18.png",
+    "docs/zju-courses/生物传感器与测试技术/ppt/[1]课程和背景-NEW.pdf",
+    "docs/zju-courses/生物传感器与测试技术/ppt/[5]固定化技术.pdf",
+    "docs/zju-courses/生物传感器与测试技术/历年卷/ADC补充练习.pdf",
+    "docs/zju-courses/生物传感器与测试技术/历年卷/2025-2026.pdf",
+    "docs/zju-courses/生物传感器与测试技术/历年卷/2024-2025.pdf",
+    "docs/zju-courses/生物传感器与测试技术/历年卷/2022-2023.pdf",
+    "docs/zju-courses/生物传感器与测试技术/历年卷/历年试题.pdf",
+    "docs/zju-courses/生物传感器与测试技术/历年卷/历年试题.tex",
+    "docs/zju-courses/生物传感器与测试技术/历年卷",
     "docs/zju-courses/社会心理学/复习笔记.md",
-    "docs/zju-courses/社会心理学/ppt/第七章 社会认知.pdf",
-    "docs/zju-courses/机械设计基础/ppt/轴和轴毂联接.pdf",
+    "docs/zju-courses/社会心理学/assets/复习笔记-1.png",
+    "docs/zju-courses/社会心理学/note.md",
     "docs/others/moments/moments.md",
-    "docs/others/moments/assets/90d1c687f704cacdb3c65f6a5252827e.jpg",
-    "docs/others/moments/assets/0af174e31971053696dce736b1e8f1cb.jpg",
-    "docs/zju-courses/社会心理学/assets/复习笔记.png",
-    "docs/zju-courses/机械设计基础/ppt/机械设计基础总论.pdf",
-    "docs/zju-courses/机械制造基础/ppt/7互换性原理.pdf",
-    "docs/zju-courses/生物传感器与测试技术/assets/note-11.png",
-    "docs/zju-courses/生物传感器与测试技术/assets/note-10.png",
-    "docs/zju-courses/生物传感器与测试技术/assets/note-9.png",
-    "docs/zju-courses/生物传感器与测试技术/assets/note-8.png",
-    "docs/zju-courses/生物传感器与测试技术/assets/note-7.png",
-    "docs/zju-courses/生物传感器与测试技术/assets/note-6.png",
-    "docs/zju-courses/生物传感器与测试技术/assets/note-5.png",
-    "docs/zju-courses/机械制造基础/ppt/6 机械工程材料选择.pdf",
     "docs/zju-courses/机械设计基础/note.md",
     "docs/others/知识库/food/杭州美食.md",
-    "docs/zju-courses/社会心理学/ppt/第八章 社会知觉2026.pdf",
-    "docs/zju-courses/生物传感器与测试技术/ppt/[5]固定化技术.pdf",
-    "docs/zju-courses/生物传感器与测试技术/ppt/[6]实验基本步骤-NEW.pdf",
     "docs/zju-courses/机械制造基础/note.md",
     "docs/zju-courses/具身智能导论/note.md",
     "docs/zju-courses/习概/note.md",
