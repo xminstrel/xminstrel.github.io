@@ -5978,17 +5978,19 @@
     "expandedKeys": []
   },
   "docs/zju-courses/机械制造基础/复习笔记.md": {
-    "scroll": 83.30263565891472,
+    "scroll": 31.186976744186047,
     "cursor": {
       "from": {
-        "line": 109,
-        "ch": 10
+        "line": 44,
+        "ch": 0
       },
       "to": {
-        "line": 109,
-        "ch": 10
+        "line": 44,
+        "ch": 0
       }
     },
-    "expandedKeys": []
+    "expandedKeys": [
+      "item-1-0"
+    ]
   }
 }
