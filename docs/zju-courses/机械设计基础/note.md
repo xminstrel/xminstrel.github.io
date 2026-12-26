@@ -317,7 +317,13 @@ $$
 	![](assets/note-26.png)
 	![](assets/note-27.png)
 
+**计算轴承寿命的一般程序**
+
+> 这部分重点看一下，熟悉计算过程
+
+![](assets/note-29.png)
+
+![](assets/note-28.png)
 
 
->  轴承面对面、背对背安装是什么？
 

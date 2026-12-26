@@ -9,31 +9,15 @@
         "dimension": 60.97763048881525,
         "children": [
           {
-            "id": "2d20b46dc62dc173",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "docs/zju-courses/生物传感器与测试技术/ppt/电化学生物传感器.pdf",
-                "page": 15,
-                "left": -29,
-                "top": 387,
-                "zoom": 0.5437500000000001
-              },
-              "icon": "lucide-file-text",
-              "title": "电化学生物传感器"
-            }
-          },
-          {
             "id": "8e7297d5c54f9bd5",
             "type": "leaf",
             "state": {
               "type": "pdf",
               "state": {
                 "file": "docs/zju-courses/社会心理学/ppt/第八章 社会知觉2026.pdf",
-                "page": 13,
+                "page": 37,
                 "left": -22,
-                "top": 5,
+                "top": 21,
                 "zoom": 0.7250000000000001
               },
               "icon": "lucide-file-text",
@@ -46,34 +30,17 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "docs/zju-courses/生物传感器与测试技术/ppt/电化学生物传感器.pdf",
-                "page": 31,
+                "file": "docs/zju-courses/生物传感器与测试技术/ppt/光学生物传感器.pdf",
+                "page": 52,
                 "left": -29,
-                "top": 67,
+                "top": 45,
                 "zoom": 0.5437500000000001
               },
               "icon": "lucide-file-text",
-              "title": "电化学生物传感器"
-            }
-          },
-          {
-            "id": "a0648a4e502b9dc4",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "docs/zju-courses/机械设计基础/ppt/轴和轴毂联接.pdf",
-                "page": 48,
-                "left": -29,
-                "top": 258,
-                "zoom": 0.5437500000000001
-              },
-              "icon": "lucide-file-text",
-              "title": "轴和轴毂联接"
+              "title": "光学生物传感器"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       },
       {
         "id": "0479f1100ddeddb7",
@@ -107,37 +74,9 @@
               "icon": "lucide-file",
               "title": "复习笔记"
             }
-          },
-          {
-            "id": "4b2f289aae7f56f7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "docs/zju-courses/社会心理学/note.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "note"
-            }
-          },
-          {
-            "id": "59cf46d9915328ca",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "docs/zju-courses/机械设计基础/note.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "note"
-            }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -357,34 +296,33 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "59cf46d9915328ca",
+  "active": "774e150b405769a2",
   "lastOpenFiles": [
-    "docs/zju-courses/机械设计基础/assets/note-27.png",
-    "docs/zju-courses/机械设计基础/assets/note-26.png",
-    "docs/zju-courses/机械设计基础/assets/note-25.png",
-    "docs/zju-courses/机械设计基础/assets/note-24.png",
-    "docs/zju-courses/机械设计基础/assets/note-23.png",
-    "docs/zju-courses/机械设计基础/assets/note-22.png",
-    "docs/zju-courses/机械设计基础/assets/note-21.png",
-    "docs/zju-courses/机械设计基础/assets/note-20.png",
-    "docs/zju-courses/机械设计基础/ppt/轴和轴毂联接.pdf",
-    "docs/zju-courses/机械设计基础/note.md",
-    "docs/zju-courses/机械设计基础/assets/note-19.png",
-    "docs/zju-courses/机械设计基础/题目整理.md",
-    "docs/zju-courses/社会心理学/note.md",
-    "docs/zju-courses/社会心理学/assets/note-45.png",
-    "docs/zju-courses/社会心理学/复习笔记.md",
     "docs/zju-courses/社会心理学/ppt/第八章 社会知觉2026.pdf",
-    "docs/zju-courses/生物传感器与测试技术/ppt/电化学生物传感器.pdf",
+    "docs/zju-courses/社会心理学/复习笔记.md",
     "docs/zju-courses/生物传感器与测试技术/note.md",
-    "docs/zju-courses/生物传感器与测试技术/assets/note-26.png",
-    "docs/zju-courses/生物传感器与测试技术/ppt/[1]课程和背景-NEW.pdf",
-    "docs/zju-courses/生物传感器与测试技术/ppt/[5]固定化技术.pdf",
-    "docs/zju-courses/生物传感器与测试技术/历年卷/ADC补充练习.pdf",
-    "docs/zju-courses/生物传感器与测试技术/历年卷/2025-2026.pdf",
-    "docs/zju-courses/生物传感器与测试技术/历年卷/2024-2025.pdf",
-    "docs/zju-courses/生物传感器与测试技术/历年卷/2022-2023.pdf",
-    "docs/zju-courses/生物传感器与测试技术/历年卷/历年试题.pdf",
+    "docs/zju-courses/生物传感器与测试技术/assets/note-47.png",
+    "docs/zju-courses/生物传感器与测试技术/assets/note-46.png",
+    "docs/zju-courses/生物传感器与测试技术/ppt/光学生物传感器.pdf",
+    "docs/zju-courses/生物传感器与测试技术/assets/note-45.png",
+    "docs/zju-courses/生物传感器与测试技术/assets/note-44.png",
+    "docs/zju-courses/生物传感器与测试技术/assets/note-43.png",
+    "docs/zju-courses/生物传感器与测试技术/assets/note-42.png",
+    "docs/zju-courses/生物传感器与测试技术/assets/note-41.png",
+    "docs/zju-courses/生物传感器与测试技术/assets/note-40.png",
+    "docs/zju-courses/生物传感器与测试技术/assets/note-39.png",
+    "docs/zju-courses/生物传感器与测试技术/assets/note-38.png",
+    "docs/zju-courses/机械设计基础/ppt/带传动.pdf",
+    "docs/zju-courses/机械设计基础/ppt/螺纹联接与螺旋传动.pdf",
+    "docs/zju-courses/机械设计基础/ppt/链传动.pdf",
+    "docs/zju-courses/机械设计基础/ppt/齿轮系.pdf",
+    "docs/zju-courses/机械设计基础/ppt/齿轮传动-5.pdf",
+    "docs/zju-courses/机械设计基础/ppt/轴承（上）滚动轴承.pdf",
+    "docs/zju-courses/生物传感器与测试技术/ppt/电化学生物传感器.pdf",
+    "docs/zju-courses/机械设计基础/ppt/轴承（下）滑动轴承.pdf",
+    "docs/zju-courses/机械设计基础/note.md",
+    "docs/zju-courses/社会心理学/note.md",
+    "docs/zju-courses/机械设计基础/题目整理.md",
     "docs/others/moments/moments.md",
     "docs/others/知识库/food/杭州美食.md",
     "docs/zju-courses/机械制造基础/note.md",
