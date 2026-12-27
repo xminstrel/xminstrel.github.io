@@ -5943,7 +5943,7 @@
     ]
   },
   "docs/zju-courses/生物传感器与测试技术/note.md": {
-    "scroll": 8.731285707309928,
+    "scroll": 8.731607230092818,
     "cursor": {
       "from": {
         "line": 14,
@@ -5978,19 +5978,47 @@
     "expandedKeys": []
   },
   "docs/zju-courses/机械制造基础/复习笔记.md": {
-    "scroll": 110.07941082292668,
+    "scroll": 205.6594835342811,
     "cursor": {
       "from": {
-        "line": 132,
-        "ch": 9
+        "line": 223,
+        "ch": 4
       },
       "to": {
-        "line": 132,
-        "ch": 9
+        "line": 223,
+        "ch": 4
       }
     },
     "expandedKeys": [
       "item-1-0"
     ]
+  },
+  "docs/zju-courses/机械制造基础/21-22.md": {
+    "scroll": 0,
+    "cursor": {
+      "from": {
+        "line": 16,
+        "ch": 133
+      },
+      "to": {
+        "line": 16,
+        "ch": 133
+      }
+    },
+    "expandedKeys": []
+  },
+  "docs/zju-courses/机械制造基础/25-26 回忆卷.md": {
+    "scroll": 0.7078693392724573,
+    "cursor": {
+      "from": {
+        "line": 0,
+        "ch": 1130
+      },
+      "to": {
+        "line": 0,
+        "ch": 1130
+      }
+    },
+    "expandedKeys": []
   }
 }
